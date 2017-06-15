@@ -8,9 +8,10 @@ tags: [test, digital humanities]
 
 > The first post on my new site. Font test.
 
-Currently, there is no good solution for simultaneous proper display of Chinese characters in Simplified Chinese, Traditional Chinese, Japanese and Korean in web browsers. Google's Noto CJK (or Adobe's Source Han) cover the CJK languages, but displaying Chinese characters correctly in browsers is another task yet to accomplish.
+Currently, there is no good solution for simultaneous proper display of Chinese characters in Simplified Chinese, Traditional Chinese, Japanese and Korean in web browsers. Google's Noto CJK (or Adobe's Source Han) cover the CJK languages, but how to display Chinese characters correctly in browsers is another problem yet to solve. This site displays Simplified and Traditional Chinese correctly but not Kanji or Hanja unless a Japanese or Korean font is specifically set.
+<!--more-->
 
-This zhihu question is about cross-platform display of Chinese character.
+This Zhihu question is about cross-platform display of Chinese characters.
 > [如何保证网页的字体在各平台都尽量显示为最高质量的黑体](https://www.zhihu.com/question/19911793)
 
 The following table is for testing purpose.
