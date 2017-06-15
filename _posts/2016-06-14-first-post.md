@@ -1,9 +1,8 @@
 ---
 layout: post
 title: My first post
-categories: test_post
+categories: general
 tags: [test]
-excerpt_separator: <!--more-->
 #published: false
 ---
 

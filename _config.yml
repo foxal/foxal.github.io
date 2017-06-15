@@ -31,3 +31,5 @@ pages_list:
 
 gems:
   - jekyll-sitemap
+
+excerpt_separator: <!--more-->
