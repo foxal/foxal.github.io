@@ -4,9 +4,9 @@ title: About
 ---
 ## Me
 
-胡藝澤 （Yize Hu）
+胡藝澤 （Yize Hu <ruby><rb>胡芸沢</rb><rt>こ げいたく</rt></ruby> 호예택）
 
-_An explorer in the field of history of science and technology.  
+_An explorer in the field of history of science and technology (& other places).  
 Graduate student @[JHU-Dept HOST](http://host.jhu.edu/)._
 
 Email: [Click]({{site.author.email}})
