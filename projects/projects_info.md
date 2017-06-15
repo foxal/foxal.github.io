@@ -2,9 +2,8 @@
 layout: page
 title: My Projects
 date: 2017-06-14
-excerpt_separator: <!--more-->
-#published: false
 ---
+
 <div class="message">
   A list of my research projects.
 </div>
