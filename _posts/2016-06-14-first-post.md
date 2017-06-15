@@ -2,7 +2,7 @@
 layout: post
 title: My first post
 categories: general
-tags: [test]
+tags: [test1, test2]
 #published: false
 ---
 

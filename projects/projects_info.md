@@ -1,6 +1,6 @@
 ---
 layout: page
-title: My Projects 我的項目
+title: My Projects
 date: 2017-06-14
 excerpt_separator: <!--more-->
 #published: false

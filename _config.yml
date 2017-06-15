@@ -8,10 +8,13 @@ description:         "Yize's site. 新起点。これからも頑張ろう！"
 url:                 http://www.yizehu.com
 baseurl:             ""
 paginate:            2
+paginate_path:       '/blog/page:num'
+excerpt_separator:   <!--more-->
 
 sass:
-  sass_dir:          _sass
+  sass_dir:          _scss
   style:            :compressed
+
 # About/contact
 author:
   name:              Yize Hu
@@ -20,16 +23,36 @@ author:
 
 #github.repo:        https://github.com/foxal
 # Custom vars
-version:             1.0.1
+version:             1.1.0
 
 #navigation bar at the top of the website
 pages_list:
+  Blog 日誌: '/blog'
   Projects 項目: '/projects/projects_info'
   About 關於: '/about'
   #Archive: '/archive'
-  Feed 訂閱: '/atom.xml'
+
+
+# Navigation (2nd level links supported)
+nav:
+  Home:
+    - '/'
+  Blog:
+    - '/blog/'
+    - { Categories: '/blog/categories/' }
+    - { Tags: '/blog/tags/' }
+  Projects:
+    - '/projects/projects_info/'
+  About:
+    - '/about/'
+  Feed:
+    - '/atom.xml'
+
+# Where are tags and categories displayed
+tag_page: '/blog/tags/'
+category_page: '/blog/categories/'
 
 gems:
   - jekyll-sitemap
-
-excerpt_separator: <!--more-->
+#plugins
+#disqus_short_name: '' # leave blank if you don't want disqus
