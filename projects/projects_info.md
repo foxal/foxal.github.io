@@ -17,5 +17,5 @@ date: 2017-06-14
 
 ## Legacy or finished projects
 - Chemical fertilizer in modern China (M.A. Thesis)
-- Linggu temple
-- A query tool of paper-based Manchu-Chinese dictionaries (see [my GitHub](https://github.com/foxal).)
+- [The life of a historical memory—Linggu Temple in Nanjing]({{site.baseurl}}/projects/linggu_temple)
+- A query tool of paper-based Manchu-Chinese dictionaries (See project on my [GitHub](https://github.com/foxal/New-Manchu-Chinese-Dictionary-Query-Tool).)
