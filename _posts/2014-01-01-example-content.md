@@ -10,7 +10,7 @@ excerpt_separator: <!--more-->
 
 
 <div class="message">
-  This file serves as my template of writing md files. <br />
+  This file serves as my template for writing md files. <br />
   Howdy! This is an example blog post that shows several types of HTML content supported in this theme.
 </div>
 

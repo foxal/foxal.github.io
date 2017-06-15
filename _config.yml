@@ -3,7 +3,7 @@ permalink:           pretty
 
 # Setup
 title:               Kitsuneippiki
-tagline:             'A blog.'
+tagline:             "Yize's blog."
 description:         "Yize's personal site. 新起点。"
 url:                 https://foxal.github.io/
 baseurl:             ""
@@ -24,6 +24,10 @@ version:             1.0.0
 
 #navigation bar at the top of the website
 pages_list:
+  Projects: '/projects/project1'
   About: '/about'
   #Archive: '/archive'
   Feed: '/atom.xml'
+
+gems:
+  - jekyll-sitemap
