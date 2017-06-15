@@ -5,7 +5,7 @@ date: 2014-01-02 13:01 #overrides date in title
 categories: test post
 tags: [tag2, tag3]
 excerpt_separator: <!--more-->
-#published: false
+published: false
 ---
 
 

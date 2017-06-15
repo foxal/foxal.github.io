@@ -4,7 +4,7 @@ title: What's Jekyll?
 date: 2013-12-30 13:01 #overrides date in title
 categories: test post
 tags: [tag1, tag2]
-#published: false
+published: false
 ---
 
 [Jekyll](http://jekyllrb.com) is a static site generator, an open-source tool for creating simple yet powerful websites of all shapes and sizes. From [the project's readme](https://github.com/mojombo/jekyll/blob/master/README.markdown):

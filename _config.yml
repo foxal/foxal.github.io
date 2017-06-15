@@ -3,11 +3,11 @@ permalink:           pretty
 
 # Setup
 title:               Kitsuneippiki
-tagline:             "Yize's blog."
-description:         "Yize's personal site. 新起点。"
-url:                 https://foxal.github.io/
+tagline:             "狐一匹"
+description:         "Yize's site. 新起点。これからも頑張ろう！"
+url:                 http://www.yizehu.com
 baseurl:             ""
-paginate:            5
+paginate:            2
 
 sass:
   sass_dir:          _sass
@@ -15,19 +15,19 @@ sass:
 # About/contact
 author:
   name:              Yize Hu
-  url:
+  url:               www.yizehu.com
   email:
 
 #github.repo:        https://github.com/foxal
 # Custom vars
-version:             1.0.0
+version:             1.0.1
 
 #navigation bar at the top of the website
 pages_list:
-  Projects: '/projects/project1'
-  About: '/about'
+  Projects 項目: '/projects/projects_info'
+  About 關於: '/about'
   #Archive: '/archive'
-  Feed: '/atom.xml'
+  Feed 訂閱: '/atom.xml'
 
 gems:
   - jekyll-sitemap
