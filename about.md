@@ -4,10 +4,11 @@ title: About
 ---
 ## Me
 
-胡藝澤 （Yize Hu <ruby><rb>胡芸沢</rb><rt>こ げいたく</rt></ruby> 호예택）
+胡藝澤 （Yize Hu <font face="ＭＳ Ｐゴシック"><ruby><rb>胡芸沢</rb><rt>こ げいたく</rt></ruby></font> 호예택）
 
-_An explorer in the field of history of science and technology (& other places).  
-Graduate student @[JHU-Dept HOST](http://host.jhu.edu/)._
+_A curious explorer in the field of history of science and technology (& other places).  
+Doctoral student @[JHU-Dept HOST](http://host.jhu.edu/).  
+M.A. in EALAC, Columbia U (2017.5)._
 
 Email: [Click]({{site.author.email}})
 
