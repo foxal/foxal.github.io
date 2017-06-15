@@ -1,19 +1,9 @@
-# Permalinks
-permalink:           pretty
-
-# Setup
+#site info
 title:               Kitsuneippiki
 tagline:             "狐一匹"
 description:         "Yize's site. 新起点。これからも頑張ろう！"
 url:                 http://www.yizehu.com
 baseurl:             ""
-paginate:            2
-paginate_path:       '/blog/page:num'
-excerpt_separator:   <!--more-->
-
-sass:
-  sass_dir:          _scss
-  style:            :compressed
 
 # About/contact
 author:
@@ -21,7 +11,17 @@ author:
   url:               www.yizehu.com
   email:             http://www.google.com/recaptcha/mailhide/d?k=01Qcml7Yyqlk7oBMQVp2P--A==&c=pc110qbofzNXJ9eWGamtIqL2qQQKYDXmadl0N9QYfJ0=
 
-#github.repo:        https://github.com/foxal
+#site settings
+permalink:           pretty
+paginate:            2
+paginate_path:       '/blog/page:num'
+excerpt_separator:   <!--more-->
+sass:
+  sass_dir:          _scss
+  style:            :compressed
+gems:
+  - jekyll-sitemap
+
 # Custom vars
 version:             1.1.0
 
@@ -31,7 +31,6 @@ pages_list:
   Projects 項目: '/projects/projects_info'
   About 關於: '/about'
   #Archive: '/archive'
-
 
 # Navigation (2nd level links supported)
 nav:
@@ -49,10 +48,8 @@ nav:
     - '/atom.xml'
 
 # Where are tags and categories displayed
-tag_page: '/blog/tags/'
 category_page: '/blog/categories/'
+tag_page: '/blog/tags/'
 
-gems:
-  - jekyll-sitemap
 #plugins
 #disqus_short_name: '' # leave blank if you don't want disqus
