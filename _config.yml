@@ -15,6 +15,7 @@ author:
 #site settings
 permalink:           pretty
 timezone:            America/New_York
+encoding:            UTF-8
 paginate:            5
 paginate_path:       '/blog/page:num'
 excerpt_separator:   <!--more-->
