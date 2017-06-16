@@ -2,7 +2,7 @@
 layout: post
 title: Font display problem of Chinese characters in CJK languages
 categories: tech
-tags: [test, digital humanities]
+tags: [presentation, digital humanities]
 #published: false
 ---
 > The first post on my new site. Font test.
