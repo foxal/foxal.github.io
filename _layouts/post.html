@@ -36,7 +36,7 @@ layout: default
   </ul>
 </div>
 
-{% if site.disqus_short_name %}
+{% if site.disqus_short_name and page.comment_switch %}
 <div class="comments">
   <h2>Comments</h2>
   <div id="disqus_thread"></div>

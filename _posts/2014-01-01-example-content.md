@@ -6,6 +6,7 @@ categories: test
 tags: [tag2, tag3]
 excerpt_separator: <!--more-->
 published: false
+comment_switch: false
 ---
 
 

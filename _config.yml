@@ -51,5 +51,25 @@ nav:
 category_page: '/blog/categories/'
 tag_page: '/blog/tags/'
 
+#default values
+defaults:
+  -
+    scope:
+      path: ""
+      type: "pages"
+    values:
+      comment_switch: false
+      #control (together with disqus_short_name) whether a comment panel is opened on pages.
+      #add "comment_switch: true" to the metadata section of a page.md file to enable disqus on that page.
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      comment_switch: true #control (together with disqus_short_name) whether a comment panel is opened on posts
+
 #plugins
-disqus_short_name: 'www-yizehu-com' # leave blank if you don't want disqus
+disqus_short_name: 'www-yizehu-com' # leave blank if you want to close disqus on the whole site
+
+#other settings:
+#add last updated date to pages: e.g. "update_date: 2017-06-16"

@@ -1,7 +1,9 @@
 ---
-layout: page_with_comments
+layout: page
 title: Linggu Temple in Nanjing
 date: 2013-01-01
+update_date: 2017-06-16
+comment_switch: true
 ---
 
 ### Memory Entanglement behind Dual Identity: National Revolutionary Army Cemetery and Linggu Temple in Nanjing  
