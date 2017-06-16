@@ -11,6 +11,7 @@ author:
   url:               www.yizehu.com
   email:             http://www.google.com/recaptcha/mailhide/d?k=01Qcml7Yyqlk7oBMQVp2P--A==&c=pc110qbofzNXJ9eWGamtIqL2qQQKYDXmadl0N9QYfJ0=
   github:            https://github.com/foxal
+
 #site settings
 permalink:           pretty
 paginate:            5
@@ -21,7 +22,6 @@ sass:
   style:            :compressed
 gems:
   - jekyll-sitemap
-  - jekyll-archives
 
 # Custom vars
 version:             1.2.0
