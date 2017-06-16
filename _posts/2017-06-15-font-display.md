@@ -14,7 +14,7 @@ This Zhihu question is about cross-platform display of Chinese characters: [如�
 
 This article also helps: [Languages and Chinese characters on the web](http://www.growingwiththeweb.com/2014/03/languages-and-chinese-characters-on-the-web.html).
 
-The following table is for testing purpose 测试用 (no **lang** attribute set).
+The following table is for testing purpose 测试用 (no **lang** attribute or font set).
 
 Language | Texts
 ------------ | -------------
@@ -25,6 +25,8 @@ Language | Texts
 English|first post.
 
 <span lang="jp">沢山　画面　所 来た　篇　乗る 雲</span> (with **lang** attribute set to "jp".)
+
+<span style="font-family:MS Mincho">沢山　画面　所 来た　篇　乗る 雲</span> (with font set to "MS Mincho".)
 
 My current font setting is:
 ```css
