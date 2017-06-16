@@ -8,7 +8,8 @@ title: About
 
 _A curious explorer in the field of history of science and technology (& other places).  
 Doctoral student @[JHU-Dept HOST](http://host.jhu.edu/).  
-M.A. in EALAC, Columbia U (2017.5)._
+M.A. in EALAC, Columbia U (2017.5).  
+B.Sc. in Chemistry, Nanjing U (2013.6)_
 
 Email: [Click]({{site.author.email}})
 
