@@ -8,26 +8,28 @@ tags: [test, digital humanities]
 
 > The first post on my new site. Font test.
 
-Currently, there is no good solution for simultaneous proper display of Chinese characters in Simplified Chinese, Traditional Chinese, Japanese and Korean in web browsers. Google's Noto CJK (or Adobe's Source Han) cover the CJK languages, but how to display Chinese characters correctly in browsers is another problem yet to solve. In most occasions, this site displays Simplified and Traditional Chinese correctly but not Kanji or Hanja unless a Japanese or Korean font or a **lang** HTML attribute is specifically set.
+Currently, there is no good solution for simultaneous proper display of Chinese characters in Simplified Chinese, Traditional Chinese, Japanese and Korean in web browsers. Google's Noto CJK (or Adobe's Source Han) cover the CJK languages, but how to display Chinese characters correctly in browsers is another problem yet to solve. In most occasions, this site displays Simplified and Traditional Chinese correctly but not Kanji or Hanja unless a Japanese or Korean font or a **lang** HTML attribute (may not work) is specifically set.
 <!--more-->
 
 This Zhihu question is about cross-platform display of Chinese characters: [如何保证网页的字体在各平台都尽量显示为最高质量的黑体](https://www.zhihu.com/question/19911793).
 
 This article also helps: [Languages and Chinese characters on the web](http://www.growingwiththeweb.com/2014/03/languages-and-chinese-characters-on-the-web.html).
 
-The following table is for testing purpose.
+The following table is for testing purpose (no **lang** attribute set).
 
 Language | Texts
 ------------ | -------------
-简体中文|为有源头活水来。篇章 乘坐　云
-繁體中文|爲有源頭活水來。篇章 乘坐 雲
-日本語|沢山　画面　所 来た　篇　乗る 雲
-한국어|李世乭 문자 文字
+简体中文（中国大陆）|为有源头活水来。编纂 乘坐　云
+繁體中文（中國大陸）|爲有源頭活水來。所 編纂 乘坐 雲
+日本語|源頭が活水の来る為なり　所　編纂　乗る 雲 沢山　画面
+한국어|문자 文字 李世乭
 English|first post.
+
+<p lang="jp">沢山　画面　所 来た　篇　乗る 雲 (with **lang** attribute set to "jp")</p>
 
 My current font setting is:
 ```css
-$font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", serif;
+$font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei","ＭＳ Ｐゴシック",  serif;
 $font-sans: "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "PT Sans", Helvetica, Arial, sans-serif;
 $font-font-awesome: FontAwesome;
 ```
