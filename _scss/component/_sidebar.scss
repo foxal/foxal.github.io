@@ -53,6 +53,9 @@
 }
 .sidebar-item {
   padding: 1rem;
+  a, strong {
+    text-decoration: none;
+  }
 }
 .sidebar-item p:last-child {
   margin-bottom: 0;
