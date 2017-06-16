@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: page_with_comments
 title: Linggu Temple in Nanjing
 date: 2013-01-01
 ---
