@@ -25,11 +25,10 @@ Language | Texts
 한국어|문자 文字 李世乭
 English|first post.
 
-<p lang="jp">沢山　画面　所 来た　篇　乗る 雲 (with **lang** attribute set to "jp")</p>
-
+<p lang="jp">沢山　画面　所 来た　篇　乗る 雲 (with <b>lang</b> attribute set to "jp")</p>
 My current font setting is:
 ```css
-$font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei","ＭＳ Ｐゴシック",  serif;
+$font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "ＭＳ Ｐゴシック", serif;
 $font-sans: "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "PT Sans", Helvetica, Arial, sans-serif;
 $font-font-awesome: FontAwesome;
 ```
