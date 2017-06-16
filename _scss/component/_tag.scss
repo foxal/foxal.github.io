@@ -20,6 +20,28 @@
   @include transition(all .1s ease-in-out);
 }
 
+.post-category-tag {
+  display: inline-block;
+  background: rgba($theme-color, 0.15);
+  padding: 0 .5rem;
+  margin-right: .5rem;
+  border-radius: 5px;
+  color: $theme-color;
+  font-family: $font-sans;
+  font-size: 100%;
+  &:before {
+    content: "\f07c";
+    font-family: $font-font-awesome;
+    padding-right: .5em;
+  }
+  &:hover {
+    text-decoration: none;
+    background: $theme-color;
+    color: $white;
+  }
+  @include transition(all .1s ease-in-out);
+}
+
 .tags-expo {
   :target:before {
     content:"";
@@ -62,4 +84,3 @@
     font-family: $font-sans;
   }
 }
-

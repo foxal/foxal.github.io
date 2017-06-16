@@ -10,10 +10,10 @@ author:
   name:              Yize Hu
   url:               www.yizehu.com
   email:             http://www.google.com/recaptcha/mailhide/d?k=01Qcml7Yyqlk7oBMQVp2P--A==&c=pc110qbofzNXJ9eWGamtIqL2qQQKYDXmadl0N9QYfJ0=
-
+  github:            https://github.com/foxal
 #site settings
 permalink:           pretty
-paginate:            2
+paginate:            5
 paginate_path:       '/blog/page:num'
 excerpt_separator:   <!--more-->
 sass:
@@ -31,7 +31,7 @@ pages_list:
   Blog 日誌: '/blog'
   Projects 項目: '/projects/projects_info'
   About 關於: '/about'
-  #Archive: '/archive'
+  #Archive: '/blog/archive'
 
 # Navigation (2nd level links supported)
 nav:
@@ -41,12 +41,11 @@ nav:
     - '/blog/'
     - { Categories: '/blog/categories/' }
     - { Tags: '/blog/tags/' }
+    - { Archive: '/blog/archive/'}
   Projects:
     - '/projects/projects_info/'
   About:
     - '/about/'
-  Feed:
-    - '/atom.xml'
 
 # Where are tags and categories displayed
 category_page: '/blog/categories/'

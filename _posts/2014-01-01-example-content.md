@@ -1,9 +1,9 @@
 ---
 layout: post
 title: Example content
-date: 2014-01-02 13:01 #overrides date in title
-categories: test2
-tags: [test2, tag3]
+date: 2013-12-02 13:01 #overrides date in title
+categories: test
+tags: [tag2, tag3]
 excerpt_separator: <!--more-->
 published: false
 ---
