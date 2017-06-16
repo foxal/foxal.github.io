@@ -5,7 +5,6 @@ categories: tech
 tags: [test, digital humanities]
 #published: false
 ---
-
 > The first post on my new site. Font test.
 
 Currently, there is no good solution for simultaneous proper display of Chinese characters in Simplified Chinese, Traditional Chinese, Japanese and Korean in web browsers. Google's Noto CJK (or Adobe's Source Han) covers all CJK languages, but how to display Chinese characters correctly in browsers is another problem yet to solve. In most occasions, this site displays Simplified and Traditional Chinese correctly but not kanji or hanja unless a Japanese or Korean font or a **lang** HTML attribute is specifically set. The latter may not work.
@@ -25,7 +24,8 @@ Language | Texts
 한국어|문자 文字 李世乭
 English|first post.
 
-<p lang="jp">沢山　画面　所 来た　篇　乗る 雲 (with <b>lang</b> attribute set to "jp")</p>
+<span lang="jp">沢山　画面　所 来た　篇　乗る 雲</span> (with **lang** attribute set to "jp".)
+
 My current font setting is:
 ```css
 $font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "ＭＳ Ｐゴシック", serif;
