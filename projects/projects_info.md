@@ -4,10 +4,7 @@ title: My Projects
 date: 2017-06-14
 ---
 
-<div class="message">
-  A list of my research projects.
-</div>
-
+>A list of my research projects.
 <!--more-->
 
 ## Working projects

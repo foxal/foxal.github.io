@@ -4,7 +4,9 @@ layout: default
 
 <div class="page">
   <h1 class="page-title">{{ page.title }}</h1>
-  {{ content }}
+  <article>
+    {{ content }}
+  </article>
   <p style="text-align:right">{% if page.update_date %}
   <span class="post-date">Last updated: {{ page.update_date | date_to_string }}</span>
   {% endif %}
