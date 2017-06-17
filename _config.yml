@@ -70,6 +70,6 @@ defaults:
 
 #plugins
 disqus_short_name: 'www-yizehu-com' # leave blank if you want to close disqus on the whole site
-
+google_analytics_token: UA-101190526-1
 #other settings:
 #add last updated date to pages: e.g. "update_date: 2017-06-16"
