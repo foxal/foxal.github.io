@@ -3,7 +3,7 @@ layout: post
 title: What's Jekyll?
 date: 2013-12-30 13:01 #overrides date in title
 categories: test
-tags: [tag1, tag2]
+tags: [test1, test2]
 published: false
 ---
 
