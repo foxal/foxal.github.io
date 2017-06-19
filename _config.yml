@@ -13,7 +13,7 @@ author:
   github:            https://github.com/foxal
 
 #site settings
-permalink:           /:year/:month/:day/:title.html #if categories contain Chinese characters, using pretty permalink will cause 404 error.
+permalink:           /:year/:month/:day/:title #if categories contain Chinese characters, using pretty permalink will cause 404 error.
 paginate:            5
 paginate_path:       '/blog/page:num'
 excerpt_separator:   <!--more--> #if you forget to add this excerpt_separator in text, the post on the /blog page will be truncated by the first 100 words. See blog/index.html.
