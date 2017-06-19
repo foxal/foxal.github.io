@@ -3,15 +3,16 @@ layout: post
 title: Example content
 date: 2013-12-02 13:01 #overrides date in title
 categories: test
-tags: [test2, test1]
+tags: [test]
 excerpt_separator: <!--more-->
 #published: false
 comment_switch: false
 ---
 
+**This page serves as my template for writing markdonw files.**
 
 <div class="message">
-  This file serves as my template for writing md files. <br />
+
   Howdy! This is an example blog post that shows several types of HTML content supported in this theme.
 </div>
 

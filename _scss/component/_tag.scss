@@ -1,7 +1,7 @@
 .post-tag {
   display: inline-block;
   background: rgba($theme-color, 0.15);
-  padding: 0 .5rem;
+  padding: .1rem .5rem;
   margin: .2rem .1rem;
   border-radius: 4px;
   color: $theme-color;
@@ -23,7 +23,7 @@
 .post-category-tag {
   display: inline-block;
   background: rgba($theme-color, 0.15);
-  padding: 0 .5rem;
+  padding: .1rem .5rem;
   margin-right: .5rem;
   border-radius: 4px;
   color: $theme-color;

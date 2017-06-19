@@ -2,10 +2,11 @@
 layout: post
 title: What's Jekyll?
 date: 2013-12-30 13:01 #overrides date in title
-categories: zest
-tags: [test1, test2]
+categories: test
+tags: [test]
 #published: false
 ---
+**This page serves as my template for writing markdonw files.**
 
 [Jekyll](http://jekyllrb.com) is a static site generator, an open-source tool for creating simple yet powerful websites of all shapes and sizes. From [the project's readme](https://github.com/mojombo/jekyll/blob/master/README.markdown):
 

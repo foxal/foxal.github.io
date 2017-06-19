@@ -5,24 +5,32 @@ title: Categories
 
 <div class="tags-expo">
   <div class="tags-expo-list">
+    {% for tag in site.categories  %}
+      {% assign tag_name = tag[0] %}
+      {% assign taglist = taglist | append: tag_name |append: "@" %}
+    {% endfor %}
 
-    {% for tag in site.categories %}
-    <a href="#{{ tag[0] | slugify }}" class="post-category-tag">{{ tag[0] }}</a>
+    {% assign sorted_taglist = taglist | split: "@" |sort %}
+
+    {% for sorted_tag in sorted_taglist %}
+    <a href="#{{ sorted_tag | slugify }}" class="post-category-tag">{{ sorted_tag }}</a>
     {% endfor %}
   </div>
   <hr/>
   <div class="tags-expo-section">
-    {% for tag in site.categories %}
-    <h2 id="{{ tag[0] | slugify }}">{{ tag[0] }}</h2>
+    {% for sorted_tag in sorted_taglist %}
+    <h2 id="{{ sorted_tag | slugify }}">{{ sorted_tag }}</h2>
     <ul>
-      {% for post in tag[1] %}
-        <a class="post-title" href="{{ site.baseurl }}{{ post.url }}">
+    {% for post in site.posts %}
+      {% if post.categories contains sorted_tag %}
+      <a class="post-title" href="{{ site.baseurl }}{{ post.url }}">
       <li>
         {{ post.title }}
       <small class="post-date">{{ post.date | date_to_string }}</small>
       </li>
       </a>
-      {% endfor %}
+      {% endif %}
+    {% endfor %}
     </ul>
     {% endfor %}
   </div>
