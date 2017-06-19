@@ -22,7 +22,7 @@ title: Tags
       {% if sorted_tag_array[0].size == 2 %}
         {% assign sorted_tag_size = sorted_tag_array[0] | slice: 1 %}
       {% endif %}
-      <a href="#{{ tag[0] | slugify }}" class="post-tag">{{sorted_tag_array[1]}}<small> ×{{sorted_tag_size}}</small></a>
+      <a href="#{{ sorted_tag_array[1] | slugify }}" class="post-tag">{{sorted_tag_array[1]}}<small> ×{{sorted_tag_size}}</small></a>
     {% endfor %}
   </div>
   <hr/>
@@ -34,7 +34,7 @@ title: Tags
         {% assign sorted_tag_size = sorted_tag_array[0] | slice: 1 %}
       {% endif %}
 
-      <h2 id="{{ tag[0] | slugify }}">{{sorted_tag_array[1]}}</h2>
+      <h2 id="{{ sorted_tag_array[1] | slugify }}">{{sorted_tag_array[1]}}</h2>
       <ul>
         {% for post in site.posts %}
           {% if post.tags contains sorted_tag_array[1] %}
