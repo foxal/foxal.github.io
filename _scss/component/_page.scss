@@ -20,11 +20,13 @@
   }
 
   .page-title {
-    color: $theme-color;
+    color: darken($theme-color, 50%);
     margin-top: 0;
   }
 
   article {
-    line-height: 1.4rem;
+    color: darken($theme-color, 50%);
+    line-height: 1.2rem;
   }
+
 }

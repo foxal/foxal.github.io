@@ -2,7 +2,7 @@
   display: inline-block;
   background: rgba($theme-color, 0.15);
   padding: 0 .5rem;
-  margin-right: .5rem;
+  margin: .2rem .1rem;
   border-radius: 4px;
   color: $theme-color;
   font-family: $font-sans;
@@ -25,7 +25,7 @@
   background: rgba($theme-color, 0.15);
   padding: 0 .5rem;
   margin-right: .5rem;
-  border-radius: 5px;
+  border-radius: 4px;
   color: $theme-color;
   font-family: $font-sans;
   font-size: 100%;
@@ -53,7 +53,7 @@
     @media (min-width: 38em) {
       font-size: 0.9rem;
       .post-tag {
-        margin: .2em .3em;
+        margin: 0;
       }
     }
   }
@@ -61,10 +61,8 @@
     ul {
       list-style-type: circle;
       list-style-position: inside;
-
- padding-left: 1rem;
- text-indent: -1rem;
-
+      padding-left: 1rem;
+      text-indent: -1rem;
       li {
         @include transition(all .1s ease-in-out);
         padding: 0 1rem;
@@ -82,7 +80,7 @@
       font-size: 80%;
       color: $post-date-color;
       margin: 0;
- padding-left: 1rem;
+      padding-left: 1rem;
     }
     font-family: $font-sans;
   }

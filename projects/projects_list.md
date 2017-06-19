@@ -2,10 +2,8 @@
 layout: page
 title: My Projects
 date: 2017-06-14
+update_date: 2017-06-18
 ---
-
->A list of my research projects.
-<!--more-->
 
 ## Working projects
 - Rejuvenation technologies in modern East Asia (2016-)

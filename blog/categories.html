@@ -5,6 +5,7 @@ title: Categories
 
 <div class="tags-expo">
   <div class="tags-expo-list">
+
     {% for tag in site.categories %}
     <a href="#{{ tag[0] | slugify }}" class="post-category-tag">{{ tag[0] }}</a>
     {% endfor %}

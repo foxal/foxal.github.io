@@ -29,7 +29,7 @@ version:             1.2.1
 #navigation bar at the top of the website
 pages_list:
   Blog 日誌: '/blog'
-  Projects 項目: '/projects/projects_info'
+  Projects 項目: '/projects/projects_list'
   About 關於: '/about'
   #Archive: '/blog/archive'
 
@@ -43,7 +43,7 @@ nav:
     - { Tags: '/blog/tags/' }
     - { Archive: '/blog/archive/'}
   Projects:
-    - '/projects/projects_info/'
+    - '/projects/projects_list/'
   About:
     - '/about/'
 
