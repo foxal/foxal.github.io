@@ -9,7 +9,7 @@ excerpt_separator: <!--more-->
 comment_switch: false
 ---
 
-**This page serves as my template for writing markdonw files.**
+**This page is not authored by me. It serves as my template for writing markdonw files.**
 
 <div class="message">
 

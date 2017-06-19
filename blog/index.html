@@ -27,12 +27,12 @@ title: Blog
       {{ post.excerpt | markdownify }}
     </article>
     <div class="post-more">
-      {% if site.disqus_short_name and post.comment_switch %}
       <small>
-      <a href="{{ site.baseurl }}{{ post.url }}#disqus_thread" style="color: #505050;font-family:font-sans"> <i class="fa fa-comments" aria-hidden="true"></i>Comment</a>&nbsp;
+      {% if site.disqus_short_name and post.comment_switch %}
+      <a href="{{ site.baseurl }}{{ post.url }}#disqus_thread" style="color:#505050;font-family:font-sans"> <i class="fa fa-comments" aria-hidden="true"></i>Comment</a>&nbsp;
       {% endif %}
-      <a href="{{ site.baseurl }}{{ post.url }}" style="color: #505050;font-family:font-sans"><i class="fa fa-plus-circle" aria-hidden="true"></i>Read more</a>
-    </small>
+      <a href="{{ site.baseurl }}{{ post.url }}" style="color:#505050;font-family:font-sans"><i class="fa fa-plus-circle" aria-hidden="true"></i>Read more</a>
+      </small>
     </div>
   </div>
   {% endfor %}
