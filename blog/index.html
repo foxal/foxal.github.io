@@ -32,9 +32,9 @@ title: Blog
     </article>
     <div class="post-more">
       {% if site.disqus_short_name and post.comment_switch %}
-      <a href="{{ site.baseurl }}{{ post.url }}#disqus_thread" style="color:#505050;font-family:font-sans;font-size:80%"> <i class="fa fa-comments" aria-hidden="true"></i>Comment</a>&nbsp;
+      <a href="{{ site.baseurl }}{{ post.url }}#disqus_thread" style="color:#505050;font-family:font-sans"> <i class="fa fa-comments" aria-hidden="true"></i>Comment</a>&nbsp;
       {% endif %}
-      <a href="{{ site.baseurl }}{{ post.url }}" style="color:#505050;font-family:font-sans;font-size:80%"><i class="fa fa-plus-circle" aria-hidden="true"></i>Read more</a>
+      <a href="{{ site.baseurl }}{{ post.url }}" style="color:#505050;font-family:font-sans"><i class="fa fa-plus-circle" aria-hidden="true"></i>Read more</a>
     </div>
   </div>
   {% endfor %}
