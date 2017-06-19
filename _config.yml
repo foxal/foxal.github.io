@@ -5,7 +5,7 @@ description:         "Yize's site. 新起点。これからも頑張ろう！"
 url:                 http://www.yizehu.com
 baseurl:             ""
 
-# About/contact
+#about/contact
 author:
   name:              Yize Hu
   url:               www.yizehu.com
@@ -13,17 +13,17 @@ author:
   github:            https://github.com/foxal
 
 #site settings
-permalink:           pretty
+permalink:           /:year/:month/:day/:title.html #if categories contain Chinese characters, using pretty permalink will cause 404 error.
 paginate:            5
 paginate_path:       '/blog/page:num'
-excerpt_separator:   <!--more-->
+excerpt_separator:   <!--more--> #if you forget to add this excerpt_separator in text, the post on the /blog page will be truncated by the first 100 words. See blog/index.html.
 sass:
   sass_dir:          _scss
   style:            :compressed
 gems:
   - jekyll-sitemap
 
-# Custom vars
+#custom vars
 version:             1.2.2
 
 #navigation bar at the top of the website
@@ -33,7 +33,7 @@ pages_list:
   About 關於: '/about'
   #Archive: '/blog/archive'
 
-# Navigation (2nd level links supported)
+#navigation (2nd level links supported) in sidebar
 nav:
   Home:
     - '/'
@@ -47,7 +47,7 @@ nav:
   About:
     - '/about/'
 
-# Where are tags and categories displayed
+#where are tags and categories displayed
 category_page: '/blog/categories/'
 tag_page: '/blog/tags/'
 
@@ -71,5 +71,6 @@ defaults:
 #plugins
 disqus_short_name: 'www-yizehu-com' # leave blank if you want to close disqus on the whole site
 google_analytics_token: UA-101190526-1
+
 #other settings:
 #add last updated date to pages: e.g. "update_date: 2017-06-16"
