@@ -4,7 +4,7 @@ title: What's Jekyll?
 date: 2013-12-30 13:01 #overrides date in title
 categories: test
 tags: [test]
-#published: false
+published: false
 ---
 **This page is not authored by me. It serves as my template for writing markdonw files.**
 
