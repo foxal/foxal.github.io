@@ -29,8 +29,8 @@ English|first post.
 
 My current font setting is:
 ```css
-$font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "ＭＳ Ｐゴシック", serif;
-$font-sans:  "PT Sans", Helvetica, Arial, "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+$font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", "ＭＳ Ｐゴシック", serif;
+$font-sans:  "PT Sans", Helvetica, Arial, "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
 $font-font-awesome: FontAwesome;
 ```
 
