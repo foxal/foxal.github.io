@@ -1,37 +1,3 @@
-<<<<<<< HEAD
-/* Colors
- * Based on colors from Base16: http://chriskempson.github.io/base16/#default.
- */
-$red:      #ac4142;
-$orange:   #d28445;
-$yellow:   #f4bf75;
-$green:    #90a959;
-$cyan:     #75b5aa;
-$blue:     #6a9fb5;
-$magenta:  #aa759f;
-$brown:    #8f5536;
-$default:  #505050;
-
-$white:      #fff;
-$lightgrey:  #eee;
-$black:      #000;
-
-$theme-color: $default;
-$theme-color-dark: darken($theme-color, 10%);
-
-$post-date-color: #9a9a9a;
-$title-color: #313131;
-$masthead-title-small-color: #c0c0c0;
-
-/* Layout */
-$reverse-layout: false;
-$overlay-sidebar: false;
-
-/* Font stack */
-$font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "ＭＳ Ｐゴシック", serif;
-$font-sans:  "PT Sans", Helvetica, Arial, "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
-$font-font-awesome: FontAwesome;
-=======
 /* Colors
  * Based on colors from Base16: http://chriskempson.github.io/base16/#default.
  */
@@ -64,4 +30,3 @@ $overlay-sidebar: false;
 $font-serif: "PT Serif", Georgia, "Times New Roman", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", "ＭＳ Ｐゴシック", serif;
 $font-sans:  "PT Sans", Helvetica, Arial, "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
 $font-font-awesome: FontAwesome;
->>>>>>> ce5f8a500e6e40d107bf31390bf284cb841b2bb8
