@@ -1,3 +1,14 @@
+---
+layout: post
+title: Review material for Scientific Revolution survey course at JHU
+data: 2018-05-09 12:00
+categories: study
+tags: [history of science] [study]
+---
+
+I prepared this document for the Scientific Revolution survey exam at JHU. This page was converted to markdown from a docx file using pandoc. Something went wrong with the format. The original docx document can be downloaded here.
+<!--more-->
+
 1.  Continuity and discontinuity[^1] (the established versus the
     revolutionary)
 
