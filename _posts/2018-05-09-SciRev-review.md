@@ -6,7 +6,7 @@ categories: study
 tags: [history of science, study]
 ---
 
-I prepared this document for the Scientific Revolution survey exam at JHU. This page was converted to markdown from a docx file using pandoc. Something went wrong with the format. The original document can be downloaded here [(docx)]({{site.baseurl}}/documents/SciRev_survey.docx) or [PDF]({{site.baseurl}}/documents/SciRev_survey.pdf).
+I prepared this document for the Scientific Revolution survey exam at JHU. This page was converted to markdown from a docx file using pandoc. Something went wrong with the format. The original document can be downloaded here [docx]({{site.baseurl}}/documents/SciRev_survey.docx) or [PDF]({{site.baseurl}}/documents/SciRev_survey.pdf).
 <!--more-->
 
 1.  Continuity and discontinuity[^1] (the established versus the
