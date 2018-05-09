@@ -7,7 +7,7 @@ title: About
 胡藝澤 （Yize Hu <font face="ＭＳ Ｐゴシック"><ruby><rb>胡芸沢</rb><rt>こ げいたく</rt></ruby></font> 호예택）
 
 _A curious explorer in the field of history of science and technology (& other places).  
-Doctoral student @[JHU-Dept HOST](http://host.jhu.edu/);  
+Doctoral student @[JHU-Dept HOST](http://host.jhu.edu/people/graduate-students/);  
 M.A. in EALAC, Columbia U (2017.5);  
 B.Sc. in Chemistry, Nanjing U (2013.6)._
 
