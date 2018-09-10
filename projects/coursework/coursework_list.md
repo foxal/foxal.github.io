@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Coursework list
-date: 2018-06-17
-update_date: 2018-06-17
+date: 2018-09-10
+update_date: 2018-09-10
 comment_switch: false
 ---
 
