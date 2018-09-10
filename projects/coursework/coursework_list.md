@@ -8,4 +8,4 @@ comment_switch: false
 
 ### My coursework  
 This is a list of my coursework.
-- [The story of the first biomolecule *in silico* - an online gallery](/projects/coursework/The_first_bio-molecule_in_silico)
+- [The story of the first biomolecule *in silico* - an online gallery](/projects/coursework/the_first_bio-molecule_in_silico)
