@@ -7,6 +7,6 @@ comment_switch: true
 ---
 
 ##The story of the first biomolecule *in silico* - an online gallery
-![BPTI_X-ray_and_simulation_3.2ps]({{site.baseurl}}projects/coursework/The_first_bio-molecule_in_silico_repository/BPTI_X-ray_and_simulation_3.2ps.PNG)
+![BPTI_X-ray_and_simulation_3.2ps](/projects/coursework/The_first_bio-molecule_in_silico_repository/BPTI_X-ray_and_simulation_3.2ps.PNG)
 
 ##What was involved in the creation of the first “molecule in silico”?
