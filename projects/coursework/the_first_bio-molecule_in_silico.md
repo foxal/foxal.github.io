@@ -10,7 +10,7 @@ comment_switch: true
 *Let pictures answer!*
 ## The first biomolecule simulated by computer
 Question: what was simulated?
-<img src="/projects/coursework/the_first_bio-molecule_in_silico_repository/BPTI_X-ray_and_simulation_3.2ps.PNG" alt="drawing" height="300"/>
+<img src="/projects/coursework/The_first_bio-molecule_in_silico_repository/BPTI_X-ray_and_simulation_3.2ps.PNG" alt="drawing" height="300"/>
 Left: X-ray structure of BPTI (bovine pancreatic trypsin inhibitor) molecule; right: structure after 3.2 ps of dynamic simulation (source: McCammon, Gelin, and Karplus, “Dynamics of Folded Proteins.”)
 
 
