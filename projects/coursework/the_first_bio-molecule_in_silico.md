@@ -42,7 +42,7 @@ This is a picture of IBM 7094 in Columbia University in the 1960s. A computer of
 <img src="http://images.computerhistory.org/timeline/timeline_computers_1964.cdc6600.jpg" alt="drawing" height="250"/>
 The CDC 6600 and its successors were another series of widely deployed models for scientific computing in the 1960s and 70s.
 
-### Why acknowledged as valuable?
+### Why was the simulation result regarded as valuable?
 The early researchers did not emphasize that the simulated system in computer mirrored their real-world counterparts or use the visual similarity and impact to argue for the new method's legitimacy. Biomolecular dynamics simulation was accepted by the Karplus group and other scientists as a legitimate scientific tool because it provides information that experimental methods could not give.
 
 ## 3 After the first biomolecule *in silico*: simulation software toolkit became digital scientific instrument
