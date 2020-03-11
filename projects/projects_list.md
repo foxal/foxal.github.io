@@ -6,7 +6,7 @@ update_date: 2020-03-11
 ---
 
 ## Working projects
-- A Method for Engineering Society: Computer Simulation and the Birth of Systems Engineering in Japan, 1950s-1970s (Dissertation project, 2019-)
+- [A Method for Engineering Society: Computer Simulation and the Birth of Systems Engineering in Japan, 1950s-1970s]({{site.baseurl}}/projects/system_project) (Dissertation project, 2019-)
 - Knowledge network of science and technology in modern Japan (2016-)
 - [Database list of East Asian history](https://www.zotero.org/groups/1100756/database_list_of_east_asian_history/items) (2017-)
 - [Coursework]({{site.baseurl}}/projects/coursework/coursework_list)
