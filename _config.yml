@@ -33,7 +33,9 @@ pages_list:
   About 關於: '/about'
   #Archive: '/blog/archive'
 
+#sidebar on or off
 sidebar_on: false
+
 #navigation (2nd level links supported) in sidebar
 nav:
   Home:
