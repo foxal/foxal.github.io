@@ -19,15 +19,19 @@
  */
 
 .container {
-  max-width: 40rem;
+  max-width: 28rem;
+  &.content {
+    padding-top: 4rem;
+  }
   a {
     @if $theme-color != $default { color: $theme-color; }
   }
 }
 @media (min-width: 38em) {
   .container {
-    max-width: 32rem;
+    max-width: 50rem;
     &.content {
+      max-width: 48rem;
       padding-top: 6.5rem;
     }
   }

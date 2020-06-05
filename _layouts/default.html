@@ -6,24 +6,6 @@
   <body>
     {% if site.sidebar_on %}
       {% include sidebar.html %}
-      <label for="sidebar-checkbox" class="sidebar-toggle"></label>
-      <script>
-        (function(document) {
-          var toggle = document.querySelector('.sidebar-toggle');
-          var sidebar = document.querySelector('#sidebar');
-          var checkbox = document.querySelector('#sidebar-checkbox');
-
-          document.addEventListener('click', function(e) {
-            var target = e.target;
-
-            if(!checkbox.checked ||
-              sidebar.contains(target) ||
-              (target === checkbox || target === toggle)) return;
-
-            checkbox.checked = false;
-          }, false);
-        })(document);
-      </script>
     {% endif %}
 
     <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
@@ -46,7 +28,28 @@
         {{ content }}
       </div>
     </div>
-   
+
+    {% if site.sidebar_on %}
+    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
+    <script>
+      (function(document) {
+        var toggle = document.querySelector('.sidebar-toggle');
+        var sidebar = document.querySelector('#sidebar');
+        var checkbox = document.querySelector('#sidebar-checkbox');
+
+        document.addEventListener('click', function(e) {
+          var target = e.target;
+
+          if(!checkbox.checked ||
+            sidebar.contains(target) ||
+            (target === checkbox || target === toggle)) return;
+
+          checkbox.checked = false;
+        }, false);
+      })(document);
+    </script>
+    {% endif %}
+
     {% if site.google_analytics_token %}
     <script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){

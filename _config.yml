@@ -34,7 +34,7 @@ pages_list:
   #Archive: '/blog/archive'
 
 #sidebar on or off
-sidebar_on: false
+sidebar_on: true
 
 #navigation (2nd level links supported) in sidebar
 nav:
