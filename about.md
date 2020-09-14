@@ -11,7 +11,7 @@ Doctoral student @[JHU-Dept HOST](http://host.jhu.edu/people/graduate-students/)
 M.A. in EALAC, Columbia U (2017.5);  
 B.Sc. in Chemistry, Nanjing U (2013.6)._
 
-Email: [see this page](http://host.jhu.edu/people/graduate-students/).
+Email: [see this page]({{site.author.email}}).
 GitHub: [{{site.author.github}}]({{site.author.github}}).
 
 ## This site
