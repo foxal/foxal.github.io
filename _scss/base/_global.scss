@@ -34,18 +34,18 @@ code {
    that is currently Firefox-only (2020) */
 * {
     scrollbar-width: thin;
-    scrollbar-color: $theme-color $white;
+    scrollbar-color: $theme-color transparent;
   }
   
 /* Works on Chrome/Edge/Safari */
 *::-webkit-scrollbar {
-    width: 12px;
+    width: 6px;
   }
 *::-webkit-scrollbar-track {
-    background: $white;
+    background: transparent;
   }
 *::-webkit-scrollbar-thumb {
     background-color: $theme-color;
     border-radius: 20px;
-    border: 3px solid $white;
+    border: 3px solid transparent;
   }
