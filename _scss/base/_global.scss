@@ -38,13 +38,13 @@ code {
   }
   
   /* Works on Chrome/Edge/Safari */
-*::-webkit-scrollbar {
+body::-webkit-scrollbar {
     width: 12px;
   }
-*::-webkit-scrollbar-track {
+body::-webkit-scrollbar-track {
     background: $white;
   }
-*::-webkit-scrollbar-thumb {
+body::-webkit-scrollbar-thumb {
     background-color: $theme-color;
     border-radius: 20px;
     border: 3px solid $white;
