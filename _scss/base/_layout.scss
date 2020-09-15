@@ -19,26 +19,35 @@
  */
 
 .container {
-  max-width: 28rem;
+  max-width: 50rem;
   &.content {
+    max-width: 40rem;
     padding-top: 4rem;
   }
   a {
     @if $theme-color != $default { color: $theme-color; }
   }
 }
-@media (min-width: 8em) {
+@media (max-width: 499px) {
   .container {
-    max-width: 50rem;
     &.content {
-      max-width: 40rem;
-      padding-top: 4rem;
+      padding-top: 0rem;
     }
   }
 }
-@media (min-width: 56em) {
-  .container {
-    max-width: 50rem;
-  }
-}
+// @media (max-width: 56em) {
+//   .container {
+//     max-width: 50rem;
+//     &.content {
+//       max-width: 40rem;
+//       padding-top: 4rem;
+//     }
+//   }
+// }
+
+// @media (min-width: 56em) {
+//   .container {
+//     max-width: 50rem;
+//   }
+// }
 
