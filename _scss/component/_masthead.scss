@@ -10,6 +10,7 @@
   margin-bottom: 1rem;
   border-bottom: 1px solid $lightgrey;
   background-color: rgba(255,255,255,0.75);
+  display: flex;
   @media (min-width: 30rem) {
     position: fixed;
     width: 100%;
@@ -18,7 +19,6 @@
     margin-top: 0;
     margin-bottom: 0;
     color: $theme-color;
-    text-align: center;
     a {
       color: $theme-color;
       text-decoration: none;
