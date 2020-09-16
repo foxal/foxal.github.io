@@ -35,7 +35,7 @@ pages_list:
     - { Archive: '/blog/archive'}
   Projects 項目: 
     - '/projects/projects_list'
-    - {Dissertation: '#'}
+    - {Dissertation: '/projects/system_project'}
   About 關於: 
     - '/about'
   #Archive: '/blog/archive'
