@@ -20,13 +20,35 @@
         </h3>
       </div>
       <div class="container">
-        <h3 class="masthead-title"> 
-          {% for page in site.pages_list %}
-          &nbsp;&nbsp;&nbsp;
-          <small><a href="{{ page[1]  }}">{{ page[0] }}</a></small>
-          {% endfor %}
-        </h3>
+        <div class="masthead-title dropdown">
+            {% for page in site.pages_list %}
+            {% assign is_relative = page[1][0] | slice: 0 %}
+            {% assign url = page[1][0] %}
+            {% if is_relative == '/' %}
+              {% assign url = page[1][0] | prepend: site.baseurl %}
+            {% endif %}
+            <div class="dropbtn">
+              <a href="{{ url  }}">{{ page[0] }}</a>{% assign sub_len = page[1] | size | minus: 1 %}{% if sub_len > 0 %}&#9662{% endif %}
+              {% if site.dropdown_on %}
+              <div class="dropdown-menu">
+              
+              {% for i in (1..sub_len) %}
+                {% for sub_page in page[1][i] %}
+                  {% assign sub_is_relative = sub_page[1] | slice: 0 %}
+                  {% assign sub_url = sub_page[1] %}
+                  {% if sub_is_relative == '/' %}
+                    {% assign sub_url = sub_page[1] | prepend: site.baseurl %}
+                  {% endif %}
+                  <a href="{{ sub_url }}">{{ sub_page[0] }}</a>
+                {% endfor %}
+              {% endfor %}
+              </div>
+              {% endif %}
+            </div>
+            {% endfor %}
+        </div>
       </div>
+      
     </div>
 
     <div class="container content">

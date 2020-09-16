@@ -28,10 +28,20 @@ version:             1.2.2
 
 #navigation bar at the top of the website
 pages_list:
-  Blog 日誌: '/blog'
-  Projects 項目: '/projects/projects_list'
-  About 關於: '/about'
+  Blog 日誌: 
+    - '/blog'
+    - { Categories: '/blog/categories' }
+    - { Tags: '/blog/tags' }
+    - { Archive: '/blog/archive'}
+  Projects 項目: 
+    - '/projects/projects_list'
+    - {Dissertation: '#'}
+  About 關於: 
+    - '/about'
   #Archive: '/blog/archive'
+
+#navgation bar dropdown menu on or off
+dropdown_on: true
 
 #sidebar on or off
 sidebar_on: true

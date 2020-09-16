@@ -11,10 +11,9 @@
   border-bottom: 1px solid $lightgrey;
   background-color: rgba(255,255,255,0.75);
   display: flex;
-  @media (min-width: 30rem) {
-    position: fixed;
-    width: 100%;
-  }
+  position: fixed;
+  width: 100%;
+  transition: height 2s background-color 2s;
   .masthead-title {
     margin-top: 0;
     margin-bottom: 0;
@@ -45,3 +44,57 @@
     margin: 0;
   }
 }
+.masthead:hover {
+  background-color: $white;
+}
+
+.dropdown {
+  font-family: $font-sans;
+  display: flex;
+  overflow: hidden;
+  transition-property: opacity;
+  transition-duration: 3s;
+  .dropbtn {
+    margin-right: 1rem; /* Important for vertical align on mobile phones */
+  }
+}
+@media (max-width: 499px) {
+  .dropdown {
+    display: none;
+  }
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-menu {
+  font-size: 80%;
+  display: none;
+  position: relative;
+  background-color: transparent;
+  transition: height 2s;
+  // min-width: 160px;
+  // box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-menu a {
+  color:$theme-color;
+  // padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-menu a:hover {background-color: $masthead-title-small-color;}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover {
+  .dropdown-menu {
+    display: block;
+  }
+}
+
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+// .dropdown:hover .dropbtn {background-color: #3e8e41;}
+
