@@ -107,7 +107,7 @@ a.sidebar-nav-item:focus {
 
 /* Style the `label` that we use to target the `.sidebar-checkbox` */
 .sidebar-toggle {
-  position: absolute;
+  position: fixed;
   top:  0.25rem;
   z-index: 40;
   @if $reverse-layout {
@@ -123,17 +123,6 @@ a.sidebar-nav-item:focus {
   background-color: transparent;
   border-radius: .25rem;
   cursor: pointer;
-}
-
-@media (max-width: 600px) {
-  .sidebar-toggle {
-    top: auto;
-    bottom: 1rem;
-  }
-  .sidebarbox {
-    position: absolute;
-    bottom: 1rem;
-  }
 }
 
 .sidebar-toggle:before {
@@ -157,9 +146,19 @@ a.sidebar-nav-item:focus {
   @include background-image(linear-gradient(to bottom, $white, $white 20%, $theme-color-dark 20%, $theme-color-dark 40%, $white 40%, $white 60%, $theme-color-dark 60%, $theme-color-dark 80%, $white 80%, $white 100%));
 }
 
-@media screen {
+// For screen with width <= 600px
+@media (max-width: 600px) {
   .sidebar-toggle {
-    position: fixed;
+    top: auto;
+    bottom: 1rem;
+    background-color: $masthead-background-color;
+  }
+  .sidebarbox {
+    position: absolute;
+    bottom: 1rem;
+  }
+  .sidebar {
+    font-size: 1.2rem; /* 14px */
   }
 }
 
