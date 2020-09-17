@@ -125,6 +125,17 @@ a.sidebar-nav-item:focus {
   cursor: pointer;
 }
 
+@media (max-width: 600px) {
+  .sidebar-toggle {
+    top: auto;
+    bottom: 1rem;
+  }
+  .sidebarbox {
+    position: absolute;
+    bottom: 1rem;
+  }
+}
+
 .sidebar-toggle:before {
   display: inline-block;
   width: 1rem;

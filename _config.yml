@@ -47,16 +47,18 @@ sidebar_on: true
 
 #navigation (2nd level links supported) in sidebar
 nav:
-  Home:
-    - '/'
-  Blog:
-    - '/blog'
-    - { Categories: '/blog/categories' }
-    - { Tags: '/blog/tags' }
-    - { Archive: '/blog/archive'}
-  Projects:
+  home:
+    - '/#'
+  me: 
+    - '/#about_me'
+  projects:
     - '/projects/projects_list'
-  About:
+  blog:
+    - '/blog'
+    - { categories: '/blog/categories' }
+    - { tags: '/blog/tags' }
+    - { archive: '/blog/archive'}
+  site info:
     - '/about'
 
 #where are tags and categories displayed
