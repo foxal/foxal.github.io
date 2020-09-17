@@ -62,8 +62,16 @@
   }
 }
 @media (max-width: 499px) {
-  .dropdown {
+  // .dropdown {
+  //   display: none;
+  // }
+  #kitsuneippiki {
     display: none;
+  }
+  .dropdown .dropbtn {
+    margin-right: 0rem;
+    margin-left: 0rem;
+    min-width: 4rem;
   }
 }
 
@@ -95,7 +103,10 @@
 }
 
 /* Change color of dropdown links on hover */
-.dropdown-menu a:hover {background-color: $masthead-title-small-color;}
+.dropdown-menu a:hover {
+  background-color: $masthead-title-small-color;
+  color: $masthead-background-color;
+}
 
 /* Show the dropdown menu on hover */
 .dropdown:hover .dropdown-menu {

@@ -28,22 +28,19 @@ version:             2.0
 
 #navigation bar at the top of the website
 pages_list:
-  Blog: 
-    - '/blog'
-    - { Categories: '/blog/categories' }
-    - { Tags: '/blog/tags' }
-    - { Archive: '/blog/archive'}
-  Projects: 
-    - '/projects/projects_list'
-    - {Dissertation: '/projects/system_project'}
-    - {Project list: '/projects/projects_list'}
-  About: 
+  home:
+    - '/#'
+  me: 
     - '/#about_me'
-    - {Site info: '/about'}
+  projects: 
+    - '/projects/projects_list'
+  blog: 
+    - '/blog'
+  
   #Archive: '/blog/archive'
 
 #navgation bar dropdown menu on or off
-dropdown_on: true
+dropdown_on: false
 
 #sidebar on or off
 sidebar_on: true

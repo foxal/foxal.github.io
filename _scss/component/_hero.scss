@@ -14,7 +14,7 @@
 
 #hero::before {
   
-  background: linear-gradient(0deg, #000 0%, rgba(0,0,0,0.75) 100%);
+  // background: linear-gradient(0deg, #000 0%, rgba(0,0,0,0.75) 100%);
   background-image: url(/public/img/homewood_small_rev.jpg);
   background-position: center;
   background-repeat: no-repeat;
@@ -28,11 +28,35 @@
   right: 0px;
   bottom: 0px;
   left: 0px;
-  
-  
   content: "";
 }
 
-.has-background-white-ter {
-  background-color: #f5f5f5!important;
+#about_me {
+  * {
+  color: $white;
+  }
+  a {
+    text-decoration: underline;
+  }
+}
+#about_me::before {
+  // background: linear-gradient(0deg, #000 0%, rgba(0,0,0,0.75) 100%);
+  background-image: url(/public/img/homewood_small_rev.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  // opacity: 0.25;
+  z-index: 0;
+  position: absolute;
+  height: 100vh;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  content: "";
+}
+
+.hero-background {
+  background-color: $masthead-background-color!important;
 }
