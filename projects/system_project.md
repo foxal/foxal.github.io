@@ -3,7 +3,7 @@ layout: page
 title: A history of systems engineering and computer simulation
 date: 2020-03-11
 update_date: 2020-03-11
-comment_switch: true
+comment_switch: false
 ---
 
 ### A Method for Engineering Society: Computer Simulation and the Birth of Systems Engineering in Japan, 1950s-1970s  

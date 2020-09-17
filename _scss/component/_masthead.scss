@@ -9,9 +9,10 @@
   padding-bottom: 0.5rem;
   margin-bottom: 1rem;
   border-bottom: 1px solid $lightgrey;
-  background-color: rgba(255, 255, 255, 0.712);
+  background-color: $masthead-background-color;
   display: flex;
   position: fixed;
+  z-index: 30;
   width: 100%;
   transition: height 2s background-color 2s;
   .masthead-title {
@@ -44,18 +45,20 @@
     margin: 0;
   }
 }
-.masthead:hover {
-  background-color: $white;
-}
+// .masthead:hover {
+//   background-color: $white;
+// }
 
 .dropdown {
   font-family: $font-sans;
   display: flex;
   overflow: hidden;
-  transition-property: opacity;
-  transition-duration: 3s;
   .dropbtn {
-    margin-right: 1rem; /* Important for vertical align on mobile phones */
+    margin-right: 0.5rem;
+    margin-left: 0.5rem; /* Important for vertical align on mobile phones */
+    margin-bottom: 0rem;
+    padding-left: 0rem;
+    min-width: 5rem;
   }
 }
 @media (max-width: 499px) {
@@ -71,16 +74,23 @@
   position: relative;
   background-color: transparent;
   transition: height 2s;
-  // min-width: 160px;
-  // box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  // width: 8em;
+  margin-top: 0.5rem;
+  margin-right: 0rem;
+  //  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
   z-index: 1;
 }
 
 /* Links inside the dropdown */
 .dropdown-menu a {
   color:$theme-color;
-  // padding: 12px 16px;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  padding-left: 0.1em;
+  padding-left: 0.1em;;
+  margin: 0em;
   text-decoration: none;
+  border-radius: 2px;
   display: block;
 }
 
@@ -88,11 +98,10 @@
 .dropdown-menu a:hover {background-color: $masthead-title-small-color;}
 
 /* Show the dropdown menu on hover */
-.dropdown:hover {
-  .dropdown-menu {
+.dropdown:hover .dropdown-menu {
     display: block;
   }
-}
+
 
 
 /* Change the background color of the dropdown button when the dropdown content is shown */

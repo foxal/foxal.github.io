@@ -19,10 +19,13 @@
  */
 
 .container {
-  max-width: 50rem;
-  &.content {
+  .content {
     max-width: 40rem;
+    margin: auto;
     padding-top: 4rem;
+    padding-left: 1em;
+    padding-right: 1em;
+    z-index: 20;
   }
   a {
     @if $theme-color != $default { color: $theme-color; }
@@ -30,7 +33,7 @@
 }
 @media (max-width: 499px) {
   .container {
-    &.content {
+    .content {
       padding-top: 4rem;
     }
   }

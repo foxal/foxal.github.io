@@ -19,6 +19,7 @@
   top: 0;
   bottom: 0;
   width: 14rem;
+  z-index: 10;
   visibility: hidden;
   overflow-y: auto;
   font-family: $font-sans;
@@ -99,6 +100,7 @@ a.sidebar-nav-item:focus {
 /* Hide the sidebar checkbox that we toggle with `.sidebar-toggle` */
 .sidebar-checkbox {
   position: absolute;
+  z-index: 10;
   opacity: 0;
   @include prefixer(user-select, none, webkit moz spec);
 }
@@ -107,6 +109,7 @@ a.sidebar-nav-item:focus {
 .sidebar-toggle {
   position: absolute;
   top:  0.25rem;
+  z-index: 40;
   @if $reverse-layout {
     left: auto;
     right: 1rem;
@@ -117,7 +120,7 @@ a.sidebar-nav-item:focus {
   display: block;
   padding: .25rem .75rem;
   color: $theme-color;
-  background-color: $white;
+  background-color: transparent;
   border-radius: .25rem;
   cursor: pointer;
 }
@@ -127,7 +130,7 @@ a.sidebar-nav-item:focus {
   width: 1rem;
   height: .75rem;
   content: "";
-  @include background-image(linear-gradient(to bottom, $theme-color-dark, $theme-color-dark 20%, $white 20%, $white 40%, $theme-color-dark 40%, $theme-color-dark 60%, $white 60%, $white 80%, $theme-color-dark 80%, $theme-color-dark 100%));
+  @include background-image(linear-gradient(to bottom, $theme-color-dark, $theme-color-dark 20%, transparent 20%, transparent 40%, $theme-color-dark 40%, $theme-color-dark 60%, transparent 60%, transparent 80%, $theme-color-dark 80%, $theme-color-dark 100%));
 }
 
 .sidebar-toggle:active,

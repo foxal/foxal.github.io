@@ -11,7 +11,7 @@
   <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
         content to avoid any CSS collisions with our real content. -->
   <div class="wrap">
-    <div class="masthead">
+    <nav class="masthead">
       <div class="container">
         <h3 class="masthead-title">
           <a href="{{ site.baseurl }}/" title="Home">{{ site.title }}</a>
@@ -27,11 +27,11 @@
             {% if is_relative == '/' %}
               {% assign url = page[1][0] | prepend: site.baseurl %}
             {% endif %}
-            <div class="dropbtn">
-              <a href="{{ url  }}">{{ page[0] }}</a>{% assign sub_len = page[1] | size | minus: 1 %}{% if sub_len > 0 %}&#9662{% endif %}
+            <ul class="dropbtn">
+              <a href="{{ url  }}">{{ page[0] }}</a>
               {% if site.dropdown_on %}
-              <div class="dropdown-menu">
-              
+              {% assign sub_len = page[1] | size | minus: 1 %}{% if sub_len > 0 %}&#9662{% endif %}  
+              <li class="dropdown-menu">
               {% for i in (1..sub_len) %}
                 {% for sub_page in page[1][i] %}
                   {% assign sub_is_relative = sub_page[1] | slice: 0 %}
@@ -42,16 +42,15 @@
                   <a href="{{ sub_url }}">{{ sub_page[0] }}</a>
                 {% endfor %}
               {% endfor %}
-              </div>
+              </li>
               {% endif %}
-            </div>
+            </ul>
             {% endfor %}
         </div>
       </div>
-      
-    </div>
+    </nav>
 
-    <div class="container content">
+    <div class="container">
       {{ content }}
     </div>
   </div>
