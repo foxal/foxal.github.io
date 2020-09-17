@@ -61,7 +61,7 @@
     min-width: 5rem;
   }
 }
-@media (max-width: 499px) {
+@media (max-width: 600px) {
   // .dropdown {
   //   display: none;
   // }
@@ -72,6 +72,9 @@
     margin-right: 0rem;
     margin-left: 0rem;
     min-width: 4rem;
+  }
+  .masthead .container {
+    margin-left: 0;
   }
 }
 
