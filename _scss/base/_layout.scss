@@ -35,6 +35,21 @@
   .container .content {
       padding-top: 1rem;
     }
+  html {
+    font-size: 18px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+  }
+  h3 {
+    font-size: 1.15rem;
+  }
+  h4, h5, h6 {
+    font-size: 1rem;
+  }
 }
 // @media (max-width: 56em) {
 //   .container {
