@@ -31,3 +31,6 @@ $overlay-sidebar: false;
 $font-serif: "PT Serif", Georgia, "Times New Roman", "Source Han Sans CN", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", "ＭＳ Ｐゴシック", serif;
 $font-sans:  "PT Sans", Helvetica, Arial, "Source Han Sans CN", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
 $font-font-awesome: FontAwesome;
+// For Chinese and Japanese characters; see selectors in _global.scss
+$font-Chinese: "PT Serif", Georgia, "Times New Roman", "Source Han Sans CN", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", serif;
+$font-Japanese: "PT Serif", Georgia, "Times New Roman", "ＭＳ Ｐゴシック", serif;

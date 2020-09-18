@@ -146,12 +146,11 @@ a.sidebar-nav-item:focus {
   @include background-image(linear-gradient(to bottom, $white, $white 20%, $theme-color-dark 20%, $theme-color-dark 40%, $white 40%, $white 60%, $theme-color-dark 60%, $theme-color-dark 80%, $white 80%, $white 100%));
 }
 
-// For screen with width <= 600px
-@media (max-width: 600px) {
+// For screen with width <= 38rem
+@media (max-width: 38rem) {
   .sidebar-toggle {
     top: auto;
-    bottom: 1rem;
-    background-color: $masthead-background-color;
+    bottom: 0.25rem;
   }
   .sidebarbox {
     position: absolute;

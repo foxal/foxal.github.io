@@ -33,7 +33,7 @@ pages_list:
   me: 
     - '/#about_me'
   projects: 
-    - '/projects/projects_list'
+    - '/#projects_list'
   blog: 
     - '/blog'
   
@@ -52,7 +52,7 @@ nav:
   me: 
     - '/#about_me'
   projects:
-    - '/projects/projects_list'
+    - '/#projects_list'
   blog:
     - '/blog'
     - { categories: '/blog/categories' }

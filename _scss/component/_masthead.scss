@@ -14,7 +14,6 @@
   position: fixed;
   z-index: 30;
   width: 100%;
-  transition: height 2s background-color 2s;
   .masthead-title {
     margin-top: 0;
     margin-bottom: 0;
@@ -45,6 +44,7 @@
     margin: 0;
   }
 }
+
 // .masthead:hover {
 //   background-color: $white;
 // }
@@ -54,24 +54,29 @@
   display: flex;
   overflow: hidden;
   .dropbtn {
-    margin-right: 0.5rem;
-    margin-left: 0.5rem; /* Important for vertical align on mobile phones */
     margin-bottom: 0rem;
-    padding-left: 0rem;
-    min-width: 5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
   }
 }
-@media (max-width: 600px) {
-  // .dropdown {
-  //   display: none;
-  // }
+
+@media (max-width: 47rem) {
   #kitsuneippiki {
     display: none;
   }
+}
+@media (max-width: 38rem) {
+  // .dropdown {
+  //   display: none;
+  // }
   .dropdown .dropbtn {
-    margin-right: 0rem;
-    margin-left: 0rem;
-    min-width: 4rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .masthead {
+    border-top: 1px solid $lightgrey;
+    bottom: 0;
+    margin-bottom: 0;
   }
   .masthead .container {
     margin-left: 0;

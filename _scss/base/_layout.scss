@@ -31,12 +31,10 @@
     @if $theme-color != $default { color: $theme-color; }
   }
 }
-@media (max-width: 499px) {
-  .container {
-    .content {
-      padding-top: 4rem;
+@media (max-width: 38rem) {
+  .container .content {
+      padding-top: 1rem;
     }
-  }
 }
 // @media (max-width: 56em) {
 //   .container {

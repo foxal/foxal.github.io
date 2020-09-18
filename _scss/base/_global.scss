@@ -27,6 +27,14 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -.025rem;
 }
 
+*[lang|="zh"] {
+  font-family: $font-Chinese;
+}
+
+*[lang="jp"] {
+  font-family: $font-Japanese;
+}
+
 code {
   color: #666;
 }
