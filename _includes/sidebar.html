@@ -5,16 +5,16 @@
 <!-- Toggleable sidebar -->
 <div class="sidebar" id="sidebar">
   <div class="sidebarbox">
-  <div class="sidebar-item">
-    <p>{{ site.description }}</p>
-  </div>
+    <div class="sidebar-item">
+      <p>{{ site.description }}</p>
+    </div>
 
-  <nav class="sidebar-nav">
-    {% for nav in site.nav %}
+    <nav class="sidebar-nav">
+      {% for nav in site.nav %}
       {% assign is_relative = nav[1][0] | slice: 0 %}
       {% assign url = nav[1][0] %}
       {% if is_relative == '/' %}
-        {% assign url = nav[1][0] | prepend: site.baseurl %}
+      {% assign url = nav[1][0] | prepend: site.baseurl %}
       {% endif %}
 
       {% assign sub_len = nav[1] | size | minus: 1 %}
@@ -25,36 +25,38 @@
         </a>
 
         {% for i in (1..sub_len) %}
-          {% for sub_nav in nav[1][i] %}
-            {% assign sub_is_relative = sub_nav[1] | slice: 0 %}
-            {% assign sub_url = sub_nav[1] %}
-            {% if sub_is_relative == '/' %}
-              {% assign sub_url = sub_nav[1] | prepend: site.baseurl %}
-            {% endif %}
-              <a class="sidebar-nav-item sidebar-nav-item-sub {% if page.url == sub_nav[1] %}active{% endif %}" href="{{ sub_url }}">
-                {{ sub_nav[0] }}
-              </a>
-          {% endfor %}
+        {% for sub_nav in nav[1][i] %}
+        {% assign sub_is_relative = sub_nav[1] | slice: 0 %}
+        {% assign sub_url = sub_nav[1] %}
+        {% if sub_is_relative == '/' %}
+        {% assign sub_url = sub_nav[1] | prepend: site.baseurl %}
+        {% endif %}
+        <a class="sidebar-nav-item sidebar-nav-item-sub {% if page.url == sub_nav[1] %}active{% endif %}"
+          href="{{ sub_url }}">
+          {{ sub_nav[0] }}
+        </a>
+        {% endfor %}
         {% endfor %}
       </span>
 
-    {% endfor %}
+      {% endfor %}
 
-    <span class="sidebar-nav-item">Currently v{{ site.version }}</span>
-  </nav>
+      <span class="sidebar-nav-item">Currently v{{ site.version }}</span>
+    </nav>
 
-  <div class="sidebar-item">
-    <p>
-      <a href="{{site.baseurl}}/atom.xml"><i class="fa fa-rss-square" aria-hidden="true"></i>
-      </a>|
-      <a href="{{site.author.email}}"><i class="fa fa-envelope" aria-hidden="true"></i>
-      </a>
-      <a href="{{site.author.github}}"><i class="fa fa-github" aria-hidden="true"></i>
-      </a>
-    </p>
-    <p>
-    &copy; {{ site.time | date: '%Y' }} {{ site.author.name }}. This work is liscensed under <a href="http://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.
-    </p>
+    <div class="sidebar-item sidebar-item-small">
+      <p>
+        <a href="{{site.baseurl}}/atom.xml"><i class="fa fa-rss-square" aria-hidden="true"></i>
+        </a>|
+        <a href="{{site.author.email}}"><i class="fa fa-envelope" aria-hidden="true"></i>
+        </a>
+        <a href="{{site.author.github}}"><i class="fa fa-github" aria-hidden="true"></i>
+        </a>
+      </p>
+      <p>
+        &copy; {{ site.time | date: '%Y' }} {{ site.author.name }}.<br>Otherwise stated, articles are liscensed under <a
+          href="http://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.
+      </p>
+    </div>
   </div>
-</div>
 </div>

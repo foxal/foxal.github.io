@@ -35,6 +35,11 @@ h1, h2, h3, h4, h5, h6 {
   font-family: $font-Japanese;
 }
 
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
 code {
   color: #666;
 }

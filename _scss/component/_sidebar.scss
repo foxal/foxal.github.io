@@ -23,7 +23,6 @@
   visibility: hidden;
   overflow-y: auto;
   font-family: $font-sans;
-  font-size: .875rem; /* 15px */
   color: rgba(255,255,255,.6);
   @include transition(all .3s ease-in-out);
 
@@ -41,11 +40,7 @@
     background-color: darken($theme-color-dark, 10%);
   }
 }
-@media (min-width: 30em) {
-  .sidebar {
-    font-size: .75rem; /* 14px */
-  }
-}
+
 
 /* Sidebar content */
 .sidebar a {
@@ -62,6 +57,9 @@
   margin-bottom: 0;
 }
 
+.sidebar-item-small {
+  font-size: 85%;
+}
 /* Sidebar nav */
 .sidebar-nav {
   border-bottom: 1px solid rgba(255,255,255,.1);
@@ -85,16 +83,6 @@ a.sidebar-nav-item:focus {
   text-decoration: none;
   background-color: rgba(255,255,255,.1);
   border-color: transparent;
-}
-
-@media (min-width: 48em) {
-  .sidebar-item {
-    padding: 1.5rem;
-  }
-  .sidebar-nav-item {
-    padding-left:  1.5rem;
-    padding-right: 1.5rem;
-  }
 }
 
 /* Hide the sidebar checkbox that we toggle with `.sidebar-toggle` */
@@ -157,7 +145,17 @@ a.sidebar-nav-item:focus {
     bottom: 1rem;
   }
   .sidebar {
-    font-size: 1.2rem; /* 14px */
+    font-size: 1.2rem;
+  }
+}
+
+@media (min-width: 48em) {
+  .sidebar-item {
+    padding: 1.5rem;
+  }
+  .sidebar-nav-item {
+    padding-left:  1.5rem;
+    padding-right: 1.5rem;
   }
 }
 

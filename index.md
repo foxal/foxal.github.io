@@ -5,17 +5,17 @@ title: Home
 
 <section class="hero" id="hero">
     <div class="content">
-        <h3>これやこの　行くも帰るも　別れては <br>
+        <h3 class="vertical-text" lang="jp">これやこの　行くも帰るも　別れては <br>
             知るも知らぬも　逢坂の関</h3>
     </div>
 </section>
 <section class="hero" id="about_me">
     <div class="content">
         <h3>Me</h3>
-        <p>胡藝澤 （Yize Hu <ruby>
+        <p>胡藝澤 (Yize Hu <ruby lang="jp">
                 <rb>胡芸沢</rb>
                 <rt>こ げいたく</rt>
-            </ruby> 호예택）</p>
+            </ruby> 호예택)</p>
         <p>A curious explorer in the field of history of science and technology (& other places).</p>
         <p>Doctoral student at <a href="http://host.jhu.edu/people/graduate-students/">JHU-Dept HOST</a></p>
         <p>M.A. in EALAC, Columbia U (2017.5); </p>

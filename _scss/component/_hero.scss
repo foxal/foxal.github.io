@@ -5,10 +5,11 @@
   justify-content: space-between;
   height: 100vh;
   position: relative;
+  scroll-behavior: smooth;
   // z-index: 0;
   font-family: $font-sans;
   .content {
-    padding-top: 0rem;
+    padding-top: 0!important;
   }
 }
 
