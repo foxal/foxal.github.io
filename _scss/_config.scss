@@ -32,5 +32,6 @@ $font-serif: "PT Serif", Georgia, "Times New Roman", "Noto Sans SC", "Hiragino S
 $font-sans:  "PT Sans", Helvetica, Arial, "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
 $font-font-awesome: FontAwesome;
 // For Chinese and Japanese characters; see selectors in _global.scss
-$font-Chinese: "PT Serif", Georgia, "Times New Roman", "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", serif;
-$font-Japanese: "PT Serif", Georgia, "Times New Roman", "Noto Sans JP", "ＭＳ Ｐゴシック", serif;
+$font-Chinese-sans: "PT Sans", Helvetica, Arial, "Noto Sans SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
+$font-Japanese-sans: "PT Sans", Helvetica, Arial, "Noto Sans JP", "ＭＳ Ｐゴシック", sans-serif;
+$font-Korean-sans: "PT Sans", Helvetica, Arial, "Noto Sans KR", "돋움", dotum,"산돌 고딕", sans-serif;

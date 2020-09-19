@@ -1,0 +1,33 @@
+article {
+    color: darken($theme-color, 50%);
+    line-height: 1.2rem;
+
+    // picture gallery within article
+    .pic {
+        text-align: center;
+        .pic-frame {
+            text-align: center;
+            margin: auto;
+            max-width: 100%;
+        }
+        .pic-column {
+            width: auto;
+            max-height: 6rem;
+            padding: 5px;
+            display: inline-block;
+            img {
+                margin-bottom: 0;
+                // height: auto;
+                max-width: 100%;
+                max-height: 6rem;
+            }
+            &.pic-text-size {
+                font-size: 4.5rem;
+            }
+        }
+        .pic-caption {
+            font-style: italic;
+        }
+
+    }
+  }

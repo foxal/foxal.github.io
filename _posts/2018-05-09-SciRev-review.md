@@ -2,7 +2,7 @@
 layout: post
 title: Review material for Scientific Revolution survey course at JHU
 data: 2018-05-09 12:00
-categories: study
+categories: history
 tags: [history of science, study]
 ---
 
