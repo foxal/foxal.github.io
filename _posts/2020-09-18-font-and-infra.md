@@ -11,6 +11,7 @@ tags: [presentation, digital humanities]
   - [Demonstration of problem](#demonstration-of-problem)
   - [A solution](#a-solution)
 - [Where did the uneasiness come from?](#where-did-the-uneasiness-come-from)
+  - [The consequence of unicode](#the-consequence-of-unicode)
 - [Standardization of border and techno-linguistic infrastructure?](#standardization-of-border-and-techno-linguistic-infrastructure)
 - [The future (and conclusion)](#the-future-and-conclusion)
 
@@ -34,7 +35,7 @@ CJK characters like 判, 所, and 画 have different forms in CJK languages but 
             <img src="/public/img/posts/pan_korean.png" title="Korean">
         </div>
     </div>
-    <p class="pic-caption">Left-to-right: Left-to-right: Simplified Chinese, Japanese, Korean. <br>Font: Noto Sans CJK</p>
+    <p class="pic-caption">Left-to-right: Simplified Chinese, Japanese, Korean. <br>Font: Noto Sans CJK</p>
 </div>
 
 **What we want to see**: If we write some text in one of the CKJ languages, the characters in that text should be displayed by a font of that language and therefore have the correct form. **What the reader can see should be under the author's control.**
@@ -154,10 +155,40 @@ Thanks to Internet Archive's [Wayback Machine](https://web.archive.org/), we are
 
 This is a perfect reflection of the CJK languages' difficulty with the digital world, a difficulty that is inherited from the printing age.
 
-When Joseph Needham
+There was a co-existence of printed form and handwritten form of Chinese characters in books printed by type printing technology. When Joseph Needham's _Science and Civilisation in China_ was first published in 1954, it used movable types to print Chinese characters. But handwritten form did not disappear from printed books throughout the age of type printing. For example, Toshio George Tsukahira's _Feudal Control in Tokugawa Japan: The Sankin Kōtai System_ used hadwritten form.
+
+This phenomenon is not unique to CJK characters. For some languages, such as Jurchen, using handwritten form was the only possible solution until very recent. 金啓孮's 女真文辞典 (1984) 
+<div class="pic">
+    <div class="pic-frame">
+        <div class="pic-column">
+            <img src="/public/img/posts/Tsukahira_Feudal_control_p218.png">
+            <p class="pic-caption">Tsukahira</p>
+        </div>
+        <div class="pic-column">
+            <img src="/public/img/posts/Jin_JurchenDic_p1.png">
+            <p class="pic-caption">Jin</p>
+        </div>
+    </div>
+    
+</div>
+
+
+First there was no solution, then some inconvenient and costly solution, at last the solution becomes common and low-cost but there would still be problem. It seems the printing or displaying CJK characters was never made as easy as that of English alphabet. 
+
+### The consequence of unicode
+The idea of having a unified character set for Chinese, Japanese, and Korean was meant to solve the problem of character encoding and displaying. But it became the origin of the font display problem identified in this article. This is probably an unexpected result of those who participated in the creation of unicode. Maybe some of them expected it but would sacrifice the minor accuracy and correctness which is minor compared to the bigger problem of not being able to encode and display CJK characters together. 
 
 ## Standardization of border and techno-linguistic infrastructure? 
+Standardization and encoding.
+
+Encoding means a process of de-picturization.
+
+Technological universalism
+
+The standardization and encoding of characters should be examined in the context of border formation in modern East Asia. Border is not only physical. Identifying these borders would be an indispensible step for understanding what modernity means for East Asia and the rest of the world. 
+
 There is no clear borderlines between Chinese characters used by different East Asian societies before modern time.
 
 ## The future (and conclusion)
 LaTeX still have problem with CJK characters. The unease won't disappear in the future.
+The problem brought by unicode is comparable to that of the "return" of China in an increasingly interconnected East and South East Asia. Reintegration after borderline drawing would be painful, just like the globalization in the age of sovereign nation-state.

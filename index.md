@@ -32,8 +32,7 @@ title: Home
         <article>
             <h4 id="working-projects">Working projects</h4>
             <ul>
-                <li><a href="/projects/system_project">A Method for Engineering Society: Computer Simulation and the
-                        Birth of Systems Engineering in Japan, 1950s-1970s</a> (Dissertation project, 2019-)</li>
+                <li><a href="/projects/system_project">Engineering Society: Systems Engineering, Computer Simulation, and Interdisciplinary Research in Japan, 1950s–70s</a> (Dissertation project, 2019-)</li>
                 <li>Knowledge network of science and technology in modern Japan (2016-)</li>
                 <li><a href="https://www.zotero.org/groups/1100756/database_list_of_east_asian_history/items">Database
                         list of East Asian history</a> (2017-)</li>

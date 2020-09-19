@@ -18,6 +18,10 @@ layout: default
     <article>
       {{ content }}
     </article>
+    <p style="text-align:right">{% if page.update_date %}
+      <span class="post-date">Last updated: {{ page.update_date | date_to_string }}</span>
+      {% endif %}
+    </p>
   </div>
 
   <div class="related">

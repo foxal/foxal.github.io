@@ -3,7 +3,7 @@ layout: post
 title: Sort tags and categories by post count or alphabetically in Jekyll without plugins
 data: 2017-06-19 12:00
 categories: tech
-tags: [presentation]
+tags: [representation]
 ---
 
 This post introduces a solution of sorting tags and categories by post count or alphabetically in Jekyll without plugins. Since no plugin is needed, this solution works on Github Pages. Preview it on [my site]({{site.baseurl}}/blog/tags). Because liquid template does not support direct sort of array by a value (here the post list in site.tags)'s property, I have to do some dirty work by passing tags' name and post count, separated by delimiters, to a string and sort the string by post count or alphabetically. Anyway, liquid is good at dealing with strings.
