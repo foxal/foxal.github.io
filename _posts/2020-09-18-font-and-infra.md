@@ -40,15 +40,15 @@ CJK characters like 判, 所, and 画 have different forms in CJK languages but 
 
 **What we want to see**: If we write some text in one of the CKJ languages, the characters in that text should be displayed by a font of that language and therefore have the correct form. **What the reader can see should be under the author's control.**
 
-**What usually happens**: If we just type the character without specifying its language and font, it will be displayed in one of these three forms depending on the font setting of the reader's computer and browser, which is not what we want. We want the character to be correctly displayed regardless of the reader's platform. **What the reader can see is out of the author's control.**
+**What usually happens**: If we just type a character without specifying its language and font, since there is no way for the reader's web browser to know which language this character belongs to, it will be displayed in one of these three forms depending on the font setting of the reader's computer and browser, which is not what we want. We want the character to be correctly displayed regardless of the reader's platform. **What the reader can see is out of the author's control.**
 
 ### A solution
 
-Now let's try to show the 判 character on this webpage in simplified Chinese, Japanese, and Korean, using Google's Noto Sans CJK font. I choose this font because it is open-source, free to use, and has unified style for all CJK languages. Google claims that the Noto (i.e. "no more tofu", □) "aims to support all languages with a harmonious look and feel." ([Source](https://www.google.com/get/noto/)) This is a small test to see if this goal is achieved for the CJK languages.
+Now let's try to show the 判 character on this webpage in simplified Chinese, Japanese, and Korean, using Google's Noto Sans CJK font. I choose this font because it is open-source, free to use, and has unified style for all CJK languages. Google claims that the Noto (from "no more tofu", □) "aims to support all languages with a harmonious look and feel." ([Source](https://www.google.com/get/noto/)) Unicode plus a unified font, very promising! This is a small test to see if this goal is achieved for the CJK languages.
 
 My solution consists of these three steps:
 1. Font-embedding: embed fonts on web pages to avoid the influence of local font environment.
-2. CSS configuration: use the `lang` attribute of HTML elements to specify the desired language and use CSS selectors to map this element to the desired font families.
+2. CSS configuration: use the `lang` attribute of HTML elements (or the `:lang` pseudo-class) to specify the desired language and use CSS selectors to map this element to the desired font families.
 3. Display CJK characters correctly: add a specific `lang` attribute to an HTML element, the text within this element will be displayed in the correct form required by that language.
 
 
@@ -155,7 +155,7 @@ Thanks to Internet Archive's [Wayback Machine](https://web.archive.org/), we are
 
 This is a perfect reflection of the CJK languages' difficulty with the digital world, a difficulty that is inherited from the printing age.
 
-There was a co-existence of printed form and handwritten form of Chinese characters in books printed by type printing technology. When Joseph Needham's _Science and Civilisation in China_ was first published in 1954, it used movable types to print Chinese characters. But handwritten form did not disappear from printed books throughout the age of type printing. For example, Toshio George Tsukahira's _Feudal Control in Tokugawa Japan: The Sankin Kōtai System_ used hadwritten form.
+There was a co-existence of printed form and handwritten form of Chinese characters in books printed by type printing technology. When Joseph Needham's _Science and Civilisation in China_ was first published in 1954, it used movable types to print Chinese characters. But handwritten form did not disappear from printed books throughout the age of type printing. For example, Toshio George Tsukahira's [_Feudal Control in Tokugawa Japan: The Sankin Kōtai System_](https://archive.org/details/feudalcontrolint0000tsuk/page/218) used handwritten form.
 
 This phenomenon is not unique to CJK characters. For some languages, such as Jurchen, using handwritten form was the only possible solution until very recent. 金啓孮's 女真文辞典 (1984) 
 <div class="pic">
@@ -181,7 +181,7 @@ The idea of having a unified character set for Chinese, Japanese, and Korean was
 ## Standardization of border and techno-linguistic infrastructure? 
 Standardization and encoding.
 
-Encoding means a process of de-picturization.
+Encoding means a process of de-picturization. Also an action of separating style from content?
 
 Technological universalism
 

@@ -17,7 +17,7 @@ title: Home
                 <rt>こ げいたく</rt>
             </ruby> 호예택)</p>
         <p>A curious explorer in the field of history of science and technology (& other places).</p>
-        <p>Doctoral student at <a href="http://host.jhu.edu/people/graduate-students/">JHU-Dept HOST</a></p>
+        <p>Ph.D. candidate at <a href="http://host.jhu.edu/people/graduate-students/">JHU-Dept HOST</a></p>
         <p>M.A. in EALAC, Columbia U (2017.5); </p>
         <p>B.Sc. in Chemistry, Nanjing U (2013.6).</p>
 
