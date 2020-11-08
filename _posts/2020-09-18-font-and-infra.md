@@ -145,7 +145,7 @@ Many people used pictures to ensure the correct display of CJK characters correc
     </div>
     <div class="pic-frame">
         <div class="pic-column">
-            <img src="/public/img/posts/Knuth_chinese_name_faq.png">
+            <img src="/public/img/posts/Knuth_chinese_name_faq.png" class="img-small">
         </div>
     </div>
     <p class="pic-caption">Knuth's way of showing his Chinese name. <br>Snapshots from his site's <a href="https://web.archive.org/web/19970526030917/http://www-cs-faculty.stanford.edu/~knuth">homepage</a> and <a href="https://web.archive.org/web/19970526030917/http://www-cs-faculty.stanford.edu/~knuth/faq.html#asian">FAQ page</a> on May 26th, 1997.</p>
@@ -161,15 +161,14 @@ This phenomenon is not unique to CJK characters. For some languages, such as Jur
 <div class="pic">
     <div class="pic-frame">
         <div class="pic-column">
-            <img src="/public/img/posts/Tsukahira_Feudal_control_p218.png">
+            <img src="/public/img/posts/Tsukahira_Feudal_control_p218.png" class="img-small">
             <p class="pic-caption">Tsukahira</p>
         </div>
         <div class="pic-column">
-            <img src="/public/img/posts/Jin_JurchenDic_p1.png">
+            <img src="/public/img/posts/Jin_JurchenDic_p1.png" class="img-small">
             <p class="pic-caption">Jin</p>
         </div>
     </div>
-    
 </div>
 
 
