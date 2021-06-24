@@ -49,12 +49,14 @@ Table of Content:
 - [Integrated Korean Intermediate 2 (2nd ed.)](#integrated-korean-intermediate-2-2nd-ed)
   - [8.1 stem+지(요)?](#81-stem지요)
   - [8.2 ~(으)ㄹ 테니까](#82-으ㄹ-테니까)
-  - [8.3 ~느나고](#83-느나고)
+  - [8.3 ~느라고](#83-느라고)
   - [8.4 ~(으)ㄴ/는/(으)ㄹ 줄 알다/모르다](#84-으ㄴ는으ㄹ-줄-알다모르다)
   - [9.1 하다 Vs. 되다](#91-하다-vs-되다)
   - [9.2 ~게 하다](#92-게-하다)
   - [9.3 ~는/(으)ㄴ 거예요](#93-는으ㄴ-거예요)
   - [9.4 Causative -이, -리, -히, -기, -우](#94-causative--이--리--히--기--우)
+  - [10.1 ~었/았다(가)](#101-었았다가)
+  - [10.2 stem+더라고(요)](#102-stem더라고요)
 
 # Integrated Korean Beginning 2 (2nd ed.)
 ## 17.4 N때, ~(으)ㄹ때
@@ -308,6 +310,7 @@ Table of Content:
 * Comparison:
   * vs. ~(으)면서(ながら)
 * Examples:
+  * [~았/었다(가)](#95-었았다가)
   * v.: TV를 보다가 잤어요.
   * adj.: 날씨가 춥다가 오늘 부터 따뜻해요.
   * 비가 오다가 바람이 불어요.
@@ -377,8 +380,8 @@ Table of Content:
 * Meaning: [～される、された](https://xn--cck7a8byb4j.net/%E9%9F%93%E5%9B%BD%E8%AA%9E%E2%80%90%E5%8F%97%E8%BA%AB%E2%80%90%E4%BD%BF%E5%BD%B9/)
   * Only a limited number of verbs have passive verbs.
 * Examples:
-  * ~이: 보이다, 쓰이다, 차이다 (차다 kick, 여친한테 차였어), 쌓이다 (쌓다), 놓이다 (置かれる), 섞이다(混ざる)
-  * ~히: 닫히다, 막히다 (코가 막히다), 잡히다, 잊히다, 밟히다 (踏まれる), 뽑히다 (抜かれる、選ばれる), 묻히다 (埋められる)
+  * ~이: 보이다, 쓰이다, 차이다 (차다 kick, 여친한테 차였어), 쌓이다 (쌓다, 積む), 놓이다 (置かれる), 섞이다(混ざる)
+  * ~히: 먹히다 (쥐가 고양이에게 먹히다.), 닫히다, 막히다 (코가 막히다. Nose is stuffed up), 잡히다, 잊히다, 밟히다 (踏まれる), 뽑히다 (抜かれる、選ばれる), 묻히다 (埋められる)
   * ~리: 물리다 (모기 한데 물렸어요. 사람이 개한테 물렸어요.), 열리다, 들리다 (듣다; 제 목소리가 들려요?), 팔리다, 깔리다 (be covered), 뚫리다 (to get a hole), 풀리다 (解かれる)
   * ~기: 뺏기다/빼앗기다, 안기다, 쫓기다 (追われる), 담기다 (盛られる)
 
@@ -424,7 +427,7 @@ Table of Content:
 
 ## 8.2 ~(으)ㄹ 테니까
 * Meaning: "as I intend/expect..." followed by a command, request, or suggestion [～するから、～だろうから、～するつもりだから](https://www.kpedia.jp/w/42801)
-  * 테 means intention or expectation-->"since it is the expectation that..."
+  * 테 (contraction of 터이) means intention or expectation-->"since it is the expectation that..."
 * Comparison:
   * (으)니까: 비가 오니까 운전을 조심하세요.
 * Examples:
@@ -432,19 +435,21 @@ Table of Content:
   * 나는 선물을 준비할 테니까 너는 음식을 준비해.
   * 피곤할 테니까 일찍 주무세요.
 
-## 8.3 ~느나고
+## 8.3 ~느라고
 * Meaning: [～したので，～したために　～したせいで](http://kjk-gakuin.com/42-%EF%BC%8D%EB%8A%90%EB%9D%BC%EA%B3%A0/)
   * typically followed by an expression of negative connotation
+  * the main clause cannot be in the form of request or command
   * only used with verbs (use 어/아서 instead)
   * no tense marking suffix before
   * subject must be the same in the preceding and following clauses.
 * Examples:
-  * 샤워하느나고 건화를 못 받았어요.
-  * 공부하느리고 아주 힘들어요. 
+  * 샤워하느라고 전화를 못 받았어요.
+  * 공부하느라고 아주 힘들어요. 
 
 ## 8.4 ~(으)ㄴ/는/(으)ㄹ 줄 알다/모르다
 * Meaning: speaker's incorrect assumption　[～だと思った、～だと思わなかった](http://nakajimamegumi.net/archives/186)
   * adj. and cop. take (으)ㄴ/(이)ㄴ regardless of the time of thought
+  * variation among 는/은/을 has to do with the time of the situation described relative to the time when the subject has the thought.
 * Examples:
   * 이렇게 추울 줄 몰랐어요.
   * 오늘이 마크 생일인 줄 몰랐어.
@@ -467,11 +472,12 @@ Table of Content:
   * 미용사가 머니를 예쁘게 해 줬어요.
   * 저는 제 님자친구를 기쁘게 해 줬어요.
   * 친구가 저를 한시간동안 기다리게 했어요.
-  * 의사가 저한테 콜라를 못 마니게 했어요.
+  * 의사가 저한테 콜라를 못 마시게 했어요.
   * 아이들이 방에 못 들어오게 해 주세요.
 
 ## 9.3 ~는/(으)ㄴ 거예요
 * Meaning: it is the fact that..., ～ことだ
+  * 거야, 겁니다. written form: 것이에요/것이야.
 * Examples:
   * 왜 얼굴에 상처가 났어요? 운돟 하다가 다친 거예요.
   * 뭐 하는 거예요? strong and direct. more polite: 뭐 하시는 거예요?
@@ -489,6 +495,22 @@ Table of Content:
   * 벗다-벗기다, 웃다-웃기다 (웃기지 마세요. something nonsense), 신다-신기다.
   * 자다-재우다, 타다-태우다, 깨다-깨우다
 
+## 10.1 ~었/았다(가)
+* Meaning: expressing change in momentum, action came right after the completion of the previous one. [〜し終わって、〜してから](http://kjk-gakuin.com/109-%E3%80%90%E5%8B%95%E4%BD%9C%E5%AE%8C%E4%BA%86%E5%BE%8C%E3%81%AE%E4%BB%96%E3%81%AE%E5%8B%95%E4%BD%9C%E3%81%B8%E3%81%AE%E8%BB%A2%E6%8F%9B%E8%A1%A8%E7%8F%BE%E3%80%80%E3%80%8C%EF%BC%8D%EC%95%98/)
+* Comparison: 학교에 가다가 친구를 만났다. ある動作を完全に終える前に他の動作に移ること
+* Examples:
+  * 테니스를 쳤다가 다쳤어요.
+  * 갔다(가) 오다 (갔다오다)
+  * 화장실 좀 갔다 올게요.
+  * 갔다 왔다 하다.
+
+## 10.2 stem+더라고(요)
+* Meaning: speaker's past experience (observing/witnessing something and reporting); often pronounced as 구요. [～だったよ、～たよ、～してたんだよ](https://www.kpedia.jp/w/44222)
+* Examples:
+  * 서울에 사람이 많더라고요.
+  * 열심히 공부하더라고요.
+  * 중국사람이더라고오. 여자더라고요.
+  * 선생님이 아니더라고요.
 
 
 
