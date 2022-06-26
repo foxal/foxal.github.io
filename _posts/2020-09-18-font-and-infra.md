@@ -3,7 +3,7 @@ layout: post
 title: The uneasy digital life of CJK Chinese characters
 categories: tech history
 tags: [presentation, digital humanities]
-#published: false
+published: false
 ---
 
 <h2>Table of Content</h2>
