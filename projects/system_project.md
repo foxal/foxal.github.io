@@ -2,13 +2,18 @@
 layout: page
 title: Dissertation project
 date: 2020-03-11
-update_date: 2020-09-19
-comment_switch: false
+update_date: 2022-06-30
+comment_switch: true
 ---
 
-## Working title: 
-Engineering Society: Systems Engineering, Computer Simulation, and Interdisciplinary Research in Japan, 1950s–70s
+## Topic: 
+The "systems approach" and engineering culture in postwar Japan
+
+## Working title
+A compromised dream: the success and failure of systems-based social integration in Japan, 1960s-1980s
 
 ## About the project: 
 
-My dissertation project deals with the history of the computer simulation method and the formation of the systems engineering field in Japan from the late 1950s to the early 1970s. Although different engineering fields had previously developed their own methods for dealing with complex technological problems, it was not until the 1970s that an _interdisciplinary_ approach called “systems thinking” was widely recognized and adopted by engineers and scientists. Since then, the term “system” acquired a new meaning whereby it no longer simply denoted assemblages of technological entities and objects, but also a method for studying such assemblage. Benefiting from the Japan-US scientific exchange of that time, Japanese engineers in different disciplines, including electric engineering, operations research, control engineering, cybernetics, and system dynamics, began using the method of computer simulation in the late 1950s to implement the system approach. Like their US colleagues, some of the engineers pushed for the establishment of a new field called “systems engineering (_shisutemu kōgaku_)” in Japan and adopted computer simulation as one of the field’s major methods. Focusing on these phenomena, my dissertation project aims to explain why and how Japanese engineers, such as Kodama Yōichi, Kaya Yōichi, and Katagata Zenji, applied and adapted the methods of systems engineering, especially computer simulation, to solve technological and social problems of high complexity and to reveal the dynamics of technological activities in 1970s Japan and engineers’ role in these activities.
+My dissertation project deals with the technological imagination and practice associated with the “systems approach” in engineering fields and beyond in Japan between the 1960s and the 1980s. It shows that the history of systems approach in Japan was characterized by three interconnected developments since the 1960s—the formation of a systems engineering field in the academia, the application of computer-based information systems in the industry, and the promotion of systematization policies by the government. In the 1970s, these developments culminated in the formation of a utopian dream of achieving an optimized, efficient, and free society through interdisciplinary studies and computer-based systems integration. Although this dream was dwarfed by the government’s unsuccessful experiments with “social systems” and the rise of the neo-liberal regime in the 1980s, the systems approach has a deep and everlasting impact on Japanese engineers and scientists’ understanding of human society. I argue that **to-be-revealed**. My work contributes to the literature on technocracy, engineering culture, high modernism and social governance, and technopolitics in and beyond Japan.
+
+[Link]({{site.baseurl}}/projects/system_project/system_project_old) to my original idea in 2020.
