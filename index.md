@@ -30,9 +30,9 @@ title: Home
     <div class="content">
         <h3 class="page-title">Research projects</h3>
         <article>
-            <h4 id="working-projects">Working projects</h4>
+            <h4 id="working-projects">Ongoing projects</h4>
             <ul>
-                <li><a href="/projects/system_project">Resilience of Systems: Technocracy and Information Society in Japan, 1960s–1980s</a> (Dissertation project, 2019-2024)</li>
+                <li><a href="/projects/system_project">Resilience of Systems: Technocracy and Information Society in Japan, 1960s–1980s</a> (Dissertation, 2019-2024)</li>
                 <li><a href="https://www.easdb.org">Portal to East Asian Studies Databases</a> (2023-)</li>
             </ul>
 
