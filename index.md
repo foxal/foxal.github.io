@@ -16,7 +16,7 @@ title: Home
                 <rb>胡芸沢</rb>
                 <rt>こ げいたく</rt>
             </ruby> 호예택)</p>
-        <p>A curious explorer in the field of history of science and technology (& other places).</p>
+        <p>An interdisciplinary researcher in the history of science and technology, and digital humanities.</p>
         <p>Ph.D. candidate at <a href="http://host.jhu.edu/people/graduate-students/">JHU-Dept HOST</a></p>
         <p>M.A. in EALAC, Columbia U (2017.5); </p>
         <p>B.Sc. in Chemistry, Nanjing U (2013.6).</p>
@@ -28,15 +28,12 @@ title: Home
 
 <section class="hero" id="projects_list">
     <div class="content">
-        <h3 class="page-title">My Projects</h3>
+        <h3 class="page-title">Research projects</h3>
         <article>
             <h4 id="working-projects">Working projects</h4>
             <ul>
-                <li><a href="/projects/system_project">A compromised dream: the success and failure of systems-based social integration in Japan, 1960s-1980s</a> (Dissertation project, 2019-)</li>
-                <li>Knowledge network of science and technology in modern Japan (2016-)</li>
-                <li><a href="https://www.zotero.org/groups/1100756/database_list_of_east_asian_history/items">Database
-                        list of East Asian history</a> (2017-)</li>
-                <li><a href="/projects/coursework/coursework_list">Coursework</a></li>
+                <li><a href="/projects/system_project">Resilience of Systems: Technocracy and Information Society in Japan, 1960s–1980s</a> (Dissertation project, 2019-2024)</li>
+                <li><a href="https://www.easdb.org">Portal to East Asian Studies Databases</a> (2023-)</li>
             </ul>
 
             <h4 id="legacy-or-finished-projects">Legacy or finished projects</h4>
@@ -44,14 +41,15 @@ title: Home
                 <li>Rejuvenation technologies in modern East Asia (2016-2019)</li>
                 <li>Agricultural Expertise in Modern China: Controversies over Chemical Fertilizer from 1900 to 1937
                     (M.A. Thesis, 2013-2017.4)</li>
-                <li>A query tool of paper-based Manchu-Chinese dictionaries (2015) (See project on my <a
-                        href="https://github.com/foxal/New-Manchu-Chinese-Dictionary-Query-Tool">GitHub</a>.)</li>
                 <li><a href="/projects/linggu_temple">The life of a historical memory—Linggu Temple in Nanjing</a>
                     (2013-2014)</li>
+                <li><a href="/projects/coursework/coursework_list">Coursework</a></li>
+                <li>Transliteration tool and dictionary for the Manchu language (2015) (See project on my <a
+                        href="https://github.com/foxal">GitHub</a>.)</li>
             </ul>
         </article>
         <p style="text-align:right">
-            <span class="post-date">Last updated: 11 Mar 2020</span>
+            <span class="post-date">Last updated: 08 Mar 2024</span>
 
         </p>
 
