@@ -39,9 +39,9 @@ title: Home
 
             <h4 id="legacy-or-finished-projects">Legacy or finished projects</h4>
             <ul>
-                <li>Rejuvenation technologies in modern East Asia (2016-2019)</li>
-                <li>Agricultural Expertise in Modern China: Controversies over Chemical Fertilizer from 1900 to 1937
-                    (M.A. Thesis, 2013-2017.4)</li>
+                <!-- <li>Rejuvenation technologies in modern East Asia (2016-2019)</li> -->
+                <li><a href="https://www.tandfonline.com/doi/abs/10.1080/18752160.2024.2372552">"Traitors to Their Profession": Popular Media and the Repudiation of Sakaki Yasusaburō's Rejuvenation Study in the 1920s</a> (article published in 2024, research done in 2016-2019)</li>
+                <li>Agricultural Expertise in Modern China: Controversies over Chemical Fertilizer from 1900 to 1937 (M.A. Thesis, 2013-2017.4)</li>
                 <li><a href="/projects/linggu_temple">The life of a historical memory—Linggu Temple in Nanjing</a>
                     (2013-2014)</li>
                 <li><a href="/projects/coursework/coursework_list">Coursework</a></li>
