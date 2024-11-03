@@ -50,7 +50,7 @@ title: Home
             </ul>
         </article>
         <p style="text-align:right">
-            <span class="post-date">Last updated: 08 Mar 2024</span>
+            <span class="post-date">Last updated: 03 Nov 2024</span>
 
         </p>
 
