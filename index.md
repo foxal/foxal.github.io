@@ -38,7 +38,7 @@ title: Home
                 <li><a href="https://www.easdb.org">Portal to East Asian Studies Databases</a> (2023-)</li>
             </ul>
 
-            <h4 id="legacy-or-finished-projects">Legacy or finished projects</h4>
+            <h4 id="past-projects">Past projects</h4>
             <ul>
                 <li><a href="/projects/system_project">Resilience of Systems: Technocracy and Information Society in Japan, 1960s–1980s</a> (Dissertation, 2019-2024)</li>
                 <!-- <li>Rejuvenation technologies in modern East Asia (2016-2019)</li> -->
