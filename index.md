@@ -16,12 +16,13 @@ title: Home
                 <rb>胡芸沢</rb>
                 <rt>こ げいたく</rt>
             </ruby> 호예택)</p>
-        <p>An interdisciplinary researcher in the history of science and technology, and digital humanities.</p>
-        <p>Ph.D. candidate at <a href="http://host.jhu.edu/people/graduate-students/">JHU-Dept HOST</a></p>
-        <p>M.A. in EALAC, Columbia U (2017.5); </p>
-        <p>B.Sc. in Chemistry, Nanjing U (2013.6).</p>
+        <p>An interdisciplinary explorer in history of science and technology, Japanese history, and digital humanities.</p>
+        <p>Guest Research Associate, Kyoto University (2024.10-)</p>
+        <p>Ph.D. in History of Science and Technology, Johns Hopkins University (2024.7); </p>
+        <p>M.A. in East Asian Languages and Cultures, Columbia University (2017.5); </p>
+        <p>B.Sc. in Chemistry, Nanjing University (2013.6).</p>
 
-        <p>Email: <a href="{{site.author.email}}">check department page</a>.</p>
+        <p>Email: Gmail: yizehu </p>
         <p>GitHub: <a href="{{site.author.github}}">{{site.author.github}}</a>.</p>
     </div>
 </section>
