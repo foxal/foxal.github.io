@@ -33,12 +33,14 @@ title: Home
         <article>
             <h4 id="working-projects">Ongoing projects</h4>
             <ul>
-                <li><a href="/projects/system_project">Resilience of Systems: Technocracy and Information Society in Japan, 1960s–1980s</a> (Dissertation, 2019-2024)</li>
+                <li>Digital humanities tools for social network analysis (2024-)</li>
+                <li>Automation for IsisCB (2023-)</li>
                 <li><a href="https://www.easdb.org">Portal to East Asian Studies Databases</a> (2023-)</li>
             </ul>
 
             <h4 id="legacy-or-finished-projects">Legacy or finished projects</h4>
             <ul>
+                <li><a href="/projects/system_project">Resilience of Systems: Technocracy and Information Society in Japan, 1960s–1980s</a> (Dissertation, 2019-2024)</li>
                 <!-- <li>Rejuvenation technologies in modern East Asia (2016-2019)</li> -->
                 <li><a href="https://www.tandfonline.com/doi/abs/10.1080/18752160.2024.2372552">"Traitors to Their Profession": Popular Media and the Repudiation of Sakaki Yasusaburō's Rejuvenation Study in the 1920s</a> (article published in 2024, research done in 2016-2019)</li>
                 <li>Agricultural Expertise in Modern China: Controversies over Chemical Fertilizer from 1900 to 1937 (M.A. Thesis, 2013-2017.4)</li>
