@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Dissertation project
-date: 2024-11-03
+date: 2024-12-12
 update_date: 2024-07-26
 comment_switch: true
 ---

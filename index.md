@@ -34,7 +34,7 @@ title: Home
             <h4 id="working-projects">Ongoing projects</h4>
             <ul>
                 <li>Digital humanities tools for social network analysis (2024-)</li>
-                <li>Automation for IsisCB (2023-)</li>
+                <li>Automation for <a href="https://data.isiscb.org/">IsisCB</a> (2023-): <a href="https://biblio-tagging-tool.vercel.app/">Bibliographic Items Tagging Tool</a></li>
                 <li><a href="https://www.easdb.org">Portal to East Asian Studies Databases</a> (2023-)</li>
             </ul>
 
