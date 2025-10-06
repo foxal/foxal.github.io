@@ -17,12 +17,13 @@ title: Home
                 <rt>こ げいたく</rt>
             </ruby> 호예택)</p>
         <p>An interdisciplinary explorer in history of science and technology, Japanese history, and digital humanities.</p>
-        <p>Guest Research Associate/D. Kim Foundation Postdoctoral Fellow, Kyoto University (2024.10-)</p>
+        <p>Project Assistant Professor, Keio University Graduate School of Media Design (KMD) (2025.10-)</p>
+        <p>Guest Research Associate/D. Kim Foundation Postdoctoral Fellow, Kyoto University (2024.10-2025.9)</p>
         <p>Ph.D. in History of Science and Technology, Johns Hopkins University (2024.8); </p>
         <p>M.A. in East Asian Languages and Cultures, Columbia University (2017.5); </p>
         <p>B.Sc. in Chemistry, Nanjing University (2013.6).</p>
 
-        <p>Email: Gmail: yizehu </p>
+        <p>Email: Gmail or kmd.keio.ac.jp: yizehu </p>
         <p>GitHub: <a href="{{site.author.github}}">{{site.author.github}}</a>.</p>
     </div>
 </section>
